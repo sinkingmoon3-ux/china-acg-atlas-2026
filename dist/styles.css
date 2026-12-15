@@ -9,7 +9,7 @@
 .map-config summary{cursor:pointer}
 .map-config .key-row{display:flex;flex-wrap:wrap;gap:6px}
 .map-config input{min-width:0;max-width:100%}
-.map.map-raster{height:auto;aspect-ratio:800/604;background:#fff}
+.map.map-raster{height:auto;aspect-ratio:1680/1192;background:#fff}
 .map.map-raster img{object-fit:contain}
 .map.map-raster .map-empty{color:var(--text);background:#151b2f}
 .map.map-raster circle{fill:#624aa3;fill-opacity:.55;stroke:#342764;stroke-width:1}

@@ -142,13 +142,13 @@ def build():
         annual_score_scope='年度活动分采用全时段固定最大城市年活动日，便于动画跨年比较；它不是十年综合分。',
         annual_composite_available=False,
         annual_composite_note='尚无逐年空间存量证据，年度综合指数留空。',
-        basemap_metadata='./data/national-basemap.json',basemap_status='天地图北京标准地图服务发布的全国标准地图原图',
+        basemap_metadata='./data/national-basemap.json',basemap_status='自然资源部2023年版标准地图界线版',
         spatial_coordinates_status='城市代表点来自GeoNames，未匹配者留空；非场馆位置',
         sources=[{'name':'活动来源说明','url':'./data/sources_events.md'},
                  {'name':'空间来源说明','url':'./data/sources_spaces.md'}]))
     out = ROOT/'dist'/'data'
     out.mkdir(parents=True,exist_ok=True)
-    (out/'dataset.json').write_text(json.dumps(dataset,ensure_ascii=False,indent=2),encoding='utf-8')
+    (out/'dataset.json').write_text(json.dumps(dataset,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
     for name in ('events.csv','spaces.csv','archive_candidates.csv','directory_events.csv','directory_review.json','directory_collection_log.json','collection_log.json','sources_events.md','sources_spaces.md'):
         p=ROOT/'data'/name
         if p.exists(): (out/name).write_bytes(p.read_bytes())

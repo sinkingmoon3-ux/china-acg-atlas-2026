@@ -33,5 +33,5 @@ if performances:
  if match and '文化中心' in match['display_name']:
   venues['梅赛德斯奔驰文化中心']=dict(name='梅赛德斯奔驰文化中心',lat=float(match['lat']),lon=float(match['lon']),source='https://www.openstreetmap.org/'+match['osm_type']+'/'+str(match['osm_id']),geocode_label=match['display_name']);performances[0]['located']=True
 out=dict(events=events,performances=performances,shops=shops,venues=list(venues.values()),meta=dict(window='2016—2025',source='Koyomi.Today历史目录；补充演出来自举办证据表，店铺来自品牌目录',coordinate_source='OpenStreetMap / Nominatim',coordinate_note='场馆或商场代表点，不是楼层店门或舞台精确位置。其他记录不猜位置。',note='目录记录不等于核实举办；当前店铺不回填历史年份。'))
-(R/'dist/data/shanghai.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf8')
+(R/'dist/data/shanghai.json').write_text(json.dumps(out,ensure_ascii=False,separators=(',',':')),encoding='utf8')
 print(dict(events=len(events),address_groups=len(venues),located_venues=sum(v['lat'] is not None for v in venues.values()),located_events=sum(e['located'] for e in events)))

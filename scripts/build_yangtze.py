@@ -3,7 +3,9 @@ import json, re, csv, collections, hashlib
 from pathlib import Path
 R = Path(__file__).resolve().parents[1]
 def read(p): return json.loads((R/p).read_text(encoding='utf8'))
-def write(p,x): (R/p).write_text(json.dumps(x,ensure_ascii=False,indent=2),encoding='utf8')
+def write(p,x):
+ options = {'separators': (',', ':')} if str(p) == 'dist/data/yangtze.json' else {'indent': 2}
+ (R/p).write_text(json.dumps(x,ensure_ascii=False,**options),encoding='utf8')
 def compact(s): return re.sub(r'[\s·・]', '', s or '')
 PN={'31':'上海市','32':'江苏省','33':'浙江省','34':'安徽省'}
 

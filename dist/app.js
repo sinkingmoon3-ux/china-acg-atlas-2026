@@ -97,9 +97,11 @@ function renderNationalMap(rows){
   $('map-empty').hidden=true;
   image.hidden=false;
   $('map-status').textContent='标准地图';
-  const source=el('a','',`天地图北京标准地图服务 · ${meta.review_number}`);
+  const source=el('a','',`${meta.source} · ${meta.review_number}`);
   source.href=meta.source_url;source.target='_blank';source.rel='noopener noreferrer';
-  $('map-source').replaceChildren(source,document.createTextNode(' · 城市代表点近似定位'));
+  const original=el('a','','查看无专题符号的底图');
+  original.href=meta.image;original.target='_blank';original.rel='noopener noreferrer';
+  $('map-source').replaceChildren(source,document.createTextNode(' · '),original,document.createTextNode(' · 城市代表点近似定位'));
   if(image.getAttribute('src')!==meta.image){
     image.onerror=()=>{
       image.hidden=true;$('map-empty').hidden=false;$('map-status').textContent='底图加载失败';
@@ -118,12 +120,12 @@ function renderNationalMap(rows){
     const [x,y]=meta.city_pixel_anchors?.[city.name]??projectNationalCity(city.lon,city.lat,meta.projection);
     if(!Number.isFinite(x)||!Number.isFinite(y)||x<0||x>meta.width||y<0||y>meta.height)continue;
     // Keep the official South China Sea inset and printed credits unobstructed.
-    if((x>670&&y>410)||(x<165&&y>550))continue;
+    if((x>1400&&y>800)||(x<490&&y>965)||(x>1200&&x<1360&&y>885))continue;
     const ns='http://www.w3.org/2000/svg';
     const circle=document.createElementNS(ns,'circle');
     circle.setAttribute('cx',x);
     circle.setAttribute('cy',y);
-    circle.setAttribute('r',Math.sqrt(row.value/max)*22);
+    circle.setAttribute('r',Math.sqrt(row.value/max)*44);
     circle.setAttribute('tabindex','0');
     circle.setAttribute('role','button');
     circle.setAttribute('aria-label',row.city+' '+fmt(row.value)+mapUnit());
