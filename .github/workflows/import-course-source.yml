@@ -16,7 +16,7 @@ jobs:
           set -euo pipefail
           archive="$RUNNER_TEMP/course-source.zip"
           curl --fail --silent --show-error --location --retry 2 'https://china-acg-atlas-2026.sinkingmoon3.chatgpt.site/source-code.zip' --output "$archive"
-          printf '%s  %s\n' 'c628310e6d9a28e7006aae1033165ba36e85ebd4619fa7253a835b6815dd3d7e' "$archive" | sha256sum --check --strict
+          printf '%s  %s\n' 'c8c0139988c270381a4df127c1ec87f38533437180ac87451893e27a29e0001a' "$archive" | sha256sum --check --strict
           staging="$RUNNER_TEMP/course-source"
           mkdir -p "$staging"
           unzip -q "$archive" -d "$staging"
