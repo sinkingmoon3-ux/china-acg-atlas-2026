@@ -65,3 +65,17 @@
   display: inline-block;
   margin-left: .6em;
 }
+
+.regional-point-preview .regional-preview-notice {
+  position: absolute;
+  z-index: 500;
+  top: 8px;
+  right: 8px;
+  margin: 0;
+  padding: 4px 9px;
+  border-radius: 4px;
+  background: #15233b;
+  color: white;
+  font-size: 12px;
+  pointer-events: none;
+}

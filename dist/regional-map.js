@@ -94,11 +94,14 @@ const RegionalMap = (() => {
     return result;
   }
 
-  function leaflet(center, zoom) {
+  function pointPreview(center, zoom) {
     const map = L.map('map', {center, zoom});
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom:18, attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
-    }).addTo(map);
+    const container = element('map');
+    container.classList.add('regional-point-preview');
+    const notice = document.createElement('p');
+    notice.className = 'regional-preview-notice';
+    notice.textContent = '百度底图暂未加载 · 当前仅显示资料点位';
+    container.append(notice);
     L.control.scale({imperial:false}).addTo(map);
     const markers = L.layerGroup().addTo(map);
     return {
@@ -222,12 +225,12 @@ const RegionalMap = (() => {
         return map;
       } catch {
         element('map').replaceChildren();
-        status.textContent = '百度地图或坐标转换暂不可用。请检查浏览器端 AK、域名白名单和网络。当前底图：OpenStreetMap。';
+        status.textContent = '百度地图或坐标转换暂不可用。请检查浏览器端 AK、域名白名单和网络。当前仅显示资料点位。';
       }
     } else {
-      status.textContent = '百度底图待配置浏览器端 AK。当前底图：OpenStreetMap。';
+      status.textContent = '百度底图待配置浏览器端 AK。当前仅显示资料点位。';
     }
-    return leaflet(center, zoom);
+    return pointPreview(center, zoom);
   }
 
   return {create, convertPositions, amapLink};

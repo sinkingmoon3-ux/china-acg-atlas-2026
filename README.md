@@ -2,6 +2,12 @@
 
 现代地图学课程项目。活动窗口为2016—2025，城市统计层级为地级行政区与直辖市。活动按实际举办日累计，综合方向为活动70%＋当前空间30%。
 
+## 在线作品
+
+- [全国图集](https://china-acg-atlas-2026.sinkingmoon3.chatgpt.site/) · [长三角专题](https://china-acg-atlas-2026.sinkingmoon3.chatgpt.site/yangtze) · [上海专题](https://china-acg-atlas-2026.sinkingmoon3.chatgpt.site/shanghai)
+- 全国采用带审图号的标准地图原图，长三角与上海采用百度地图及其底图内置边界。
+- 全国活动档案、区域店铺线索和原始出处保存在 `data/`，下文记录统计定义、抽检方法及 AI 协作过程。[课程要求](https://github.com/Jianghao/ucasmap/blob/gh-pages/docs/assignment-2026.md) · [制图自查清单](https://github.com/Jianghao/ucasmap/blob/gh-pages/docs/checklist-10.md)
+
 ## 当前数据边界
 
 这是可追溯公开记录的交互图集，不是全国完整活动统计。全国目录中的无记录城市保留为缺失，不补零。当前空间不能回填历史年份；没有逐年空间存量证据的年份不计算年度综合分。年度活动动画展示真实活动日记录，并保留缺失标记。
@@ -58,7 +64,7 @@ GeoNames坐标数据来源 https://download.geonames.org/export/dump/cities15000
 
 ## 上海专题（2026-12-04）
 
-入口dist/shanghai.html。全部682条上海目录记录接入月份矩阵、类型统计、地址索引和分页明细。显式合并13类常见场馆别名，其他原地址单列，当前共423个地址/场馆组。OpenStreetMap/Nominatim地理编码保留在data/shanghai_geocodes.json，生成脚本scripts/build_shanghai.py拒绝医院、道路、体育中心等不合适的结果，仅接受7个场馆代表点，覆盖57条记录；其余不使用猜测坐标。底图瓦片按访问者视窗请求OSM公开服务，保留署名；历史场馆搬迁和厅室位置仍待复核。新专题已做数据及JS语法检查，本轮没有可用浏览器工具，尚未进行浏览器视觉实测。
+入口dist/shanghai.html。全部682条上海目录记录接入月份矩阵、类型统计、地址索引和分页明细。显式合并13类常见场馆别名，其他原地址单列，当前共423个地址/场馆组。OpenStreetMap/Nominatim地理编码保留在data/shanghai_geocodes.json，生成脚本scripts/build_shanghai.py拒绝医院、道路、体育中心等不合适的结果，仅接受7个场馆代表点，覆盖57条记录；其余不使用猜测坐标。该段记录最初的定位批次；历史场馆搬迁和厅室位置仍待复核。新专题已做数据及JS语法检查，本轮没有可用浏览器工具，尚未进行浏览器视觉实测。
 
 上海专题改为店／演／展分类图钉（非比例圆），接入4条上海品牌店铺、补充1条BML举办证据；3条店铺匹配商场代表点，1条待定位。历史活动仍使用场馆代表点，同址事件保留列表，不虚构位移。新增演出与商场坐标保留OSM来源，当前店铺不回填历史年份。
 
@@ -87,4 +93,4 @@ GeoNames坐标数据来源 https://download.geonames.org/export/dump/cities15000
 
 两个专题共用百度地图 JSAPI 4.0。带来源的场馆坐标在数据文件中保留 WGS84，浏览时通过百度官方批量接口转换为 BD-09。坐标系未知的发布方参考点不会叠加到百度底图。已匹配地点还可从图钉或记录打开高德地图。
 
-公开源码包里的 `dist/data/regional-map-config.json` 保留空值。部署时可配置专用的浏览器端 AK，启用 JavaScript API 和坐标转换服务，并在 Referer 白名单加入发布域名。也可在专题内输入 AK，仅保存到当前浏览器。缺少可用配置或地图服务出现网络故障时，页面显示底图状态并保留图钉和档案的访问。
+公开源码包里的 `dist/data/regional-map-config.json` 保留空值。部署时可配置专用的浏览器端 AK，启用 JavaScript API 和坐标转换服务，并在 Referer 白名单加入发布域名。也可在专题内输入 AK，仅保存到当前浏览器。百度服务不可用时，页面仅保留无底图的点位预览与档案。定位数据仍保留实际来源及原署名。
