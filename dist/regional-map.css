@@ -18,10 +18,9 @@
   min-width: 0;
 }
 .regional-baidu-pin {
-  position: absolute;
+  position: relative;
   width: 34px;
   height: 42px;
-  transform: translate(-50%, -40px);
   border: 0;
   padding: 0;
   background: transparent;
@@ -29,6 +28,30 @@
 .regional-baidu-pin:hover, .regional-baidu-pin:focus-visible {
   background: transparent;
   outline: 2px solid #236a67;
+}
+.regional-baidu-label {
+  display: none;
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: min(230px, 65vw);
+  padding: 2px 5px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  border: 1px solid #547b86;
+  border-radius: 3px;
+  background: #112033;
+  color: white;
+  font-size: 12px;
+  pointer-events: none;
+}
+.regional-show-labels .regional-baidu-label,
+.regional-baidu-pin:hover .regional-baidu-label,
+.regional-baidu-pin:focus-visible .regional-baidu-label {
+  display: block;
 }
 .regional-baidu-popup {
   max-height: 290px;

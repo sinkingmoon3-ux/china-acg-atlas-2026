@@ -122,7 +122,8 @@ const RegionalMap = (() => {
   }
 
   function baidu(api, positions, center, zoom) {
-    const map = new api.Map('map', {enableMapClick:false, enableRotate:false, enableTilt:false});
+    const container = element('map');
+    const map = new api.Map(container, {enableMapClick:false, enableRotate:false, enableTilt:false});
     const getPoint = wgs => positions.get(positionKey(wgs));
     map.centerAndZoom(getPoint(center), zoom);
     map.enableScrollWheelZoom();
@@ -130,41 +131,34 @@ const RegionalMap = (() => {
     if (api.ZoomControl) map.addControl(new api.ZoomControl());
     else if (api.NavigationControl) map.addControl(new api.NavigationControl());
     const pins = [];
+    const showLabels = () => container.classList.toggle('regional-show-labels', map.getZoom() >= 13);
+    map.addEventListener('zoomend', showLabels);
+    showLabels();
 
-    class PlacePin extends api.Overlay {
-      constructor(point, pin) {
-        super();
-        this.point = point;
-        this.pin = pin;
-      }
-
-      initialize(host) {
-        const {html, title, popup, onClick, zIndex} = this.pin;
+    function makePin(point, {html, title, tooltip, popup, onClick, zIndex}) {
+      return new api.CustomOverlay(() => {
         const button = document.createElement('button');
         button.type = 'button';
         button.className = 'regional-baidu-pin pin-container';
         button.title = title || '';
         button.setAttribute('aria-label', title || '查看场馆档案');
         button.innerHTML = html;
-        button.style.zIndex = String(zIndex || 1);
+        if (tooltip) {
+          const label = document.createElement('span');
+          label.className = 'regional-baidu-label';
+          label.setAttribute('aria-hidden', 'true');
+          label.textContent = tooltip;
+          button.append(label);
+        }
         button.addEventListener('click', event => {
           event.stopPropagation();
           popup.classList.add('regional-baidu-popup');
-          host.openInfoWindow(new api.InfoWindow(popup, {width:280, offset:new api.Size(0,-30)}), this.point);
+          map.openInfoWindow(new api.InfoWindow(popup, {width:280, offset:new api.Size(0,-30)}), point);
           if (onClick) onClick();
         });
         button.addEventListener('pointerdown', event => event.stopPropagation());
-        host.getPanes().markerPane.appendChild(button);
-        this.button = button;
-        this.host = host;
         return button;
-      }
-
-      draw() {
-        const pixel = this.host.pointToOverlayPixel(this.point);
-        this.button.style.left = pixel.x + 'px';
-        this.button.style.top = pixel.y + 'px';
-      }
+      }, {point, anchors:[0.5,1], fixBottom:true, zIndex:zIndex || 1});
     }
 
     return {
@@ -191,7 +185,7 @@ const RegionalMap = (() => {
       addPin(position, details) {
         const point = getPoint(position);
         if (!point) return;
-        const pin = new PlacePin(point, details);
+        const pin = makePin(point, details);
         map.addOverlay(pin);
         pins.push(pin);
       }
