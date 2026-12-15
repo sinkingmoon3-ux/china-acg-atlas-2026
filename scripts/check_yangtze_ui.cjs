@@ -6,13 +6,15 @@ class Element {
  set textContent(v){this._text=String(v);this.children=[];} get textContent(){return this._text+this.children.map(x=>x.textContent).join('');}
  append(...xs){this.children.push(...xs);} replaceChildren(...xs){this._text='';this.children=xs;} get firstChild(){return this.children[0];} get options(){return this.children;}
  setAttribute(k,v){this.attributes[k]=v;} scrollIntoView(){}
+ addEventListener(){}
 }
 const html=fs.readFileSync(path.join(root,'dist/yangtze.html'),'utf8');
 const nodes=new Map([...html.matchAll(/id="([^"]+)"/g)].map(x=>[x[1],new Element('div')]));
 for(const id of ['province','city','kind','year','evidence'])nodes.get(id).value='all';nodes.get('retail').value='core';
 let tick,markerPositions=[];const fakeMap={getZoom:()=>7,on(){return this;},fitBounds(){return this;},setView(){return this;}};
 const chain={addTo(){return this;},bindPopup(){return this;},bindTooltip(){return this;}};
-const context=vm.createContext({console,Date,Map,Set,Number,String,Math,window:{matchMedia:()=>({matches:true})},document:{getElementById:id=>{assert(nodes.has(id),'missing DOM element '+id);return nodes.get(id);},createElement:tag=>new Element(tag)},fetch:async()=>({ok:true,json:async()=>JSON.parse(fs.readFileSync(path.join(root,'dist/data/yangtze.json'),'utf8'))}),L:{map:()=>fakeMap,tileLayer:()=>chain,control:{scale:()=>chain},layerGroup:()=>({addTo(){return this;},clearLayers(){markerPositions=[];}}),divIcon:x=>x,marker:(p)=>{assert(p.every(Number.isFinite),'invalid pin');markerPositions.push(p);return Object.create(chain);}},setInterval:fn=>{tick=fn;return 1;},clearInterval:()=>{tick=null;}});
+const context=vm.createContext({console,Date,Map,Set,Number,String,Math,URL,URLSearchParams,window:{matchMedia:()=>({matches:true})},document:{getElementById:id=>{assert(nodes.has(id),'missing DOM element '+id);return nodes.get(id);},createElement:tag=>new Element(tag)},fetch:async url=>({ok:true,json:async()=>url.includes('regional-map-config')?{}:JSON.parse(fs.readFileSync(path.join(root,'dist/data/yangtze.json'),'utf8'))}),L:{map:()=>fakeMap,tileLayer:()=>chain,control:{scale:()=>chain},layerGroup:()=>({addTo(){return this;},clearLayers(){markerPositions=[];}}),divIcon:x=>x,marker:(p)=>{assert(p.every(Number.isFinite),'invalid pin');markerPositions.push(p);return Object.create(chain);}},setInterval:fn=>{tick=fn;return 1;},clearInterval:()=>{tick=null;}});
+vm.runInContext(fs.readFileSync(path.join(root,'dist/regional-map.js'),'utf8'),context);
 vm.runInContext(fs.readFileSync(path.join(root,'dist/yangtze.js'),'utf8'),context);
 setImmediate(()=>{
  assert.equal(nodes.get('cities').children.length,41);

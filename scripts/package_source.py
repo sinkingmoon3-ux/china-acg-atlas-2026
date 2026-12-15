@@ -9,7 +9,10 @@ with ZipFile(target,'w',compression=ZIP_DEFLATED,compresslevel=6) as z:
         if not path.is_file() or any(x in rel.parts for x in ('.git','.cache','__pycache__')):continue
         if path.suffix in ('.zip','.gz') or path.name in {'directory_checkpoint.csv','SUBMISSION.md','boundaries_legacy_unverified.json','boundary_audit.png'}:continue
         if '.openai' in rel.parts:continue
-        z.write(path,str(rel))
+        if rel.as_posix() == 'dist/data/regional-map-config.json':
+            z.writestr(rel.as_posix(), '{"baiduBrowserAk": ""}\n')
+        else:
+            z.write(path,str(rel))
 with ZipFile(target) as z:
     assert z.testzip() is None
     assert 'dist/index.html' in z.namelist() and 'data/directory_events.csv' in z.namelist()

@@ -1,0 +1,44 @@
+.regional-basemap {
+  margin-bottom: 14px;
+  font-size: 14px;
+}
+.regional-basemap summary {
+  cursor: pointer;
+}
+.regional-basemap p {
+  margin: 6px 0;
+}
+.regional-basemap form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+.regional-basemap input {
+  min-width: 0;
+}
+.regional-baidu-pin {
+  position: absolute;
+  width: 34px;
+  height: 42px;
+  transform: translate(-50%, -40px);
+  border: 0;
+  padding: 0;
+  background: transparent;
+}
+.regional-baidu-pin:hover, .regional-baidu-pin:focus-visible {
+  background: transparent;
+  outline: 2px solid #236a67;
+}
+.regional-baidu-popup {
+  max-height: 290px;
+  overflow: auto;
+  color: #182333;
+}
+.regional-baidu-popup a {
+  color: #16536a;
+}
+.regional-map-link {
+  display: inline-block;
+  margin-left: .6em;
+}
