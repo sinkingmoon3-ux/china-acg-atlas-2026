@@ -1,0 +1,29 @@
+name: Import checked course source
+on:
+  push:
+    paths: ['.github/workflows/import-course-source.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import-source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import the verified public source package
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive="$RUNNER_TEMP/course-source.zip"
+          curl --fail --silent --show-error --location --retry 2 'https://china-acg-atlas-2026.sinkingmoon3.chatgpt.site/source-code.zip' --output "$archive"
+          printf '%s  %s\n' '7b4862eb6f8784bc140aaf0d5905016ef0a8a8b5b01a0621e24fe383d892baa3' "$archive" | sha256sum --check --strict
+          staging="$RUNNER_TEMP/course-source"
+          mkdir -p "$staging"
+          unzip -q "$archive" -d "$staging"
+          cp -a "$staging/README.md" "$staging/data" "$staging/dist" "$staging/scripts" "$staging/screenshots" .
+          git add README.md data dist scripts screenshots
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Import verified course map source and data'
+          git push origin HEAD:main
