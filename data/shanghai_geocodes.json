@@ -1,0 +1,328 @@
+{
+  "上海跨国采购会展中心": [
+    {
+      "place_id": 224930532,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 489493497,
+      "lat": "31.2244742",
+      "lon": "121.3876750",
+      "category": "office",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "office",
+      "name": "上海跨国采购会展中心A座",
+      "display_name": "上海跨国采购会展中心A座, 中江路, 长风新村街道, 普陀区, 上海市, 200062, 中国",
+      "boundingbox": [
+        "31.2243065",
+        "31.2246418",
+        "121.3874898",
+        "121.3878602"
+      ]
+    }
+  ],
+  "上海新国际博览中心": [
+    {
+      "place_id": 224741170,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 12967133,
+      "lat": "31.2118510",
+      "lon": "121.5634912",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08007911268787668,
+      "addresstype": "commercial",
+      "name": "上海新国际博览中心",
+      "display_name": "上海新国际博览中心, 花木街道, 浦东新区, 上海市, 中国",
+      "boundingbox": [
+        "31.2067361",
+        "31.2171308",
+        "121.5576857",
+        "121.5690876"
+      ]
+    }
+  ],
+  "国家会展中心 上海": [
+    {
+      "place_id": 224526516,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1437146321,
+      "lat": "31.1920509",
+      "lon": "121.2971952",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.36107739355702545,
+      "addresstype": "commercial",
+      "name": "国家会展中心（上海）",
+      "display_name": "国家会展中心（上海）, 168, 徐泾镇, 青浦区, 上海市, 中国",
+      "boundingbox": [
+        "31.1870482",
+        "31.1970189",
+        "121.2905773",
+        "121.3043253"
+      ]
+    }
+  ],
+  "上海世博展览馆": [
+    {
+      "place_id": 227048787,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 301743511,
+      "lat": "31.1844954",
+      "lon": "121.4854823",
+      "category": "tourism",
+      "type": "museum",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "tourism",
+      "name": "上海世博展览馆",
+      "display_name": "上海世博展览馆, 上南路, 上钢新村街道, 浦东新区, 上海市, 200126, 中国",
+      "boundingbox": [
+        "31.1832972",
+        "31.1857178",
+        "121.4837763",
+        "121.4871841"
+      ]
+    }
+  ],
+  "上海世贸商城": [
+    {
+      "place_id": 225005550,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1473566353,
+      "lat": "31.2037403",
+      "lon": "121.3962230",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08007911268787668,
+      "addresstype": "commercial",
+      "name": "上海世贸商城",
+      "display_name": "上海世贸商城, 虹桥街道, 长宁区, 上海市, 中国",
+      "boundingbox": [
+        "31.2027266",
+        "31.2048026",
+        "121.3945587",
+        "121.3977745"
+      ]
+    }
+  ],
+  "上海光大会展中心": [],
+  "上海木文化博物馆": [],
+  "万代南梦宫上海文化中心": [],
+  "上海诺宝中心酒店": [
+    {
+      "place_id": 226312441,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 874985535,
+      "lat": "31.1594143",
+      "lon": "121.3676993",
+      "category": "leisure",
+      "type": "sports_centre",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "leisure",
+      "name": "诺宝",
+      "display_name": "诺宝, 漕宝路快速路, 海上新村, 九星村, 七宝镇, 闵行区, 上海市, 201101, 中国",
+      "boundingbox": [
+        "31.1593643",
+        "31.1594643",
+        "121.3676493",
+        "121.3677493"
+      ]
+    }
+  ],
+  "上海宝丰联大酒店": [
+    {
+      "place_id": 224856113,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1318848667,
+      "lat": "31.3195244",
+      "lon": "121.3776487",
+      "category": "amenity",
+      "type": "hospital",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "amenity",
+      "name": "大场镇祁连卫生服务中心",
+      "display_name": "大场镇祁连卫生服务中心, 祁连山路, 祁连四村社区, 大场镇, 宝山区, 上海市, 200444, 中国",
+      "boundingbox": [
+        "31.3190439",
+        "31.3201686",
+        "121.3771604",
+        "121.3781548"
+      ]
+    }
+  ],
+  "上海宝龙美术馆": [
+    {
+      "place_id": 224077980,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 745536122,
+      "lat": "31.1604239",
+      "lon": "121.3533192",
+      "category": "tourism",
+      "type": "gallery",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "tourism",
+      "name": "宝龙美术馆",
+      "display_name": "宝龙美术馆, 新镇路, 塘南社区, 七宝镇, 闵行区, 上海市, 201101, 中国",
+      "boundingbox": [
+        "31.1596687",
+        "31.1609495",
+        "121.3529906",
+        "121.3537282"
+      ]
+    }
+  ],
+  "上海影城": [
+    {
+      "place_id": 224531777,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 292250766,
+      "lat": "31.2047035",
+      "lon": "121.4249162",
+      "category": "amenity",
+      "type": "cinema",
+      "place_rank": 30,
+      "importance": 0.12743869505990896,
+      "addresstype": "amenity",
+      "name": "Shanghai Film Art Center",
+      "display_name": "Shanghai Film Art Center, 160, 新华路, 梅家桥, 新华路街道, 法华, 长宁区, 上海市, 200052, 中国",
+      "boundingbox": [
+        "31.2041212",
+        "31.2052017",
+        "121.4242980",
+        "121.4254675"
+      ]
+    }
+  ],
+  "上海智慧湾科创园": [
+    {
+      "place_id": 225053095,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1268438297,
+      "lat": "31.3461025",
+      "lon": "121.4287245",
+      "category": "highway",
+      "type": "service",
+      "place_rank": 27,
+      "importance": 0.0400791126878767,
+      "addresstype": "road",
+      "name": "智慧湾科创大道",
+      "display_name": "智慧湾科创大道, 智慧湾科创园, 顾村镇, 宝山区, 上海市, 200443, 中国",
+      "boundingbox": [
+        "31.3443412",
+        "31.3477924",
+        "121.4277962",
+        "121.4295232"
+      ]
+    }
+  ],
+  "美罗城": [
+    {
+      "place_id": 221844391,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 225521733,
+      "lat": "31.1949173",
+      "lon": "121.4355589",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 0.36467385585497514,
+      "addresstype": "shop",
+      "name": "美罗城",
+      "display_name": "美罗城, 漕溪北路, 徐家汇, 徐家汇街道, 徐汇区, 上海市, 200030, 中国",
+      "boundingbox": [
+        "31.1942585",
+        "31.1955382",
+        "121.4341736",
+        "121.4362160"
+      ]
+    }
+  ],
+  "五角场万达广场": [
+    {
+      "place_id": 222844012,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 47084753,
+      "lat": "31.3032627",
+      "lon": "121.5092396",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08007911268787668,
+      "addresstype": "commercial",
+      "name": "万达广场",
+      "display_name": "万达广场, 600, 五角场, 五角场街道, 杨浦区, 上海市, 中国",
+      "boundingbox": [
+        "31.3016850",
+        "31.3048479",
+        "121.5075708",
+        "121.5108519"
+      ]
+    }
+  ],
+  "百联ZX创趣场": [
+    {
+      "place_id": 431921749,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1576980405,
+      "lat": "31.2392136",
+      "lon": "121.4788951",
+      "category": "shop",
+      "type": "department_store",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "shop",
+      "name": "百联ZX",
+      "display_name": "百联ZX, Нанкин, 东新桥, 外滩街道, 上海市, 黄浦区, 上海市, 200085, 中国",
+      "boundingbox": [
+        "31.2390288",
+        "31.2393664",
+        "121.4786800",
+        "121.4791070"
+      ]
+    }
+  ],
+  "百联ZX造趣场": [],
+  "梅赛德斯奔驰文化中心": [
+    {
+      "place_id": 226293128,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 137230485,
+      "lat": "31.1909263",
+      "lon": "121.4886990",
+      "category": "amenity",
+      "type": "theatre",
+      "place_rank": 30,
+      "importance": 0.45700694538322234,
+      "addresstype": "amenity",
+      "name": "梅赛德斯-奔驰文化中心",
+      "display_name": "梅赛德斯-奔驰文化中心, 1200, 世博大道, 周家渡, 周家渡街道, 浦东新区, 上海市, 200126, 中国",
+      "boundingbox": [
+        "31.1901278",
+        "31.1918314",
+        "121.4877648",
+        "121.4897175"
+      ]
+    }
+  ]
+}

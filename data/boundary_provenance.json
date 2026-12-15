@@ -1,0 +1,19 @@
+{
+  "sources": [
+    {
+      "file": "中国.shp",
+      "sha256": "976b02e845c76134ae2879cab2b3919c7177f41e2af4afcc1144d95bff15491d",
+      "features": 34,
+      "crs": "GEOGCS[\"GCS_China_Geodetic_Coordinate_System_2000\",DATUM[\"D_China_2000\",SPHEROID[\"CGCS2000\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]]"
+    },
+    {
+      "file": "十段线.shp",
+      "sha256": "dd94d30c99e999b6fbfa8e16d5f02092fb22cbc31b7d4c975ca23e1b77d0d7c9",
+      "features": 8,
+      "crs": "GEOGCS[\"GCS_China_Geodetic_Coordinate_System_2000\",DATUM[\"D_China_2000\",SPHEROID[\"CGCS2000\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]]"
+    }
+  ],
+  "source_reported_by_user": "https://www.webmap.cn/",
+  "version_status": "本地文件具体产品版本及审图依据尚未核实；网站入口由用户提供",
+  "standard_map_reference": "https://bzdt.ch.mnr.gov.cn/"
+}

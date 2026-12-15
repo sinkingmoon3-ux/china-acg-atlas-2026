@@ -1,0 +1,8 @@
+{
+  "retrieved_at": "2026-12-03",
+  "source": "https://www.koyomi.today",
+  "pages_requested": 435,
+  "records": 4536,
+  "failures": [],
+  "notes": "公开HTML目录，尊重robots禁用/api；CN过滤器存在错误归类，城市映射另行检查。"
+}

@@ -1,0 +1,592 @@
+{
+  "source": "https://event.goodsmile.info/wp-sitemap-posts-event-1.xml",
+  "retrieved_at": "2026-12-03",
+  "pages": 647,
+  "records": 63,
+  "failures": [
+    {
+      "url": "https://event.goodsmile.info/event/new-york-toy-fair-2016/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/new-york-toy-fair-2016/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/taipei-international-comics-animation-festival-2016/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/taipei-international-comics-animation-festival-2016/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/c3-in-hong-kong-2016/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/c3-in-hong-kong-2016/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/made-in-asia-8/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/made-in-asia-8/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/animejapan-2016/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/animejapan-2016/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/sakura-con-2016/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/sakura-con-2016/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/thailand-comic-con/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/thailand-comic-con/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/character1-2016-orange-rouge/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/character1-2016-orange-rouge/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/character1-2016-good-smile-company/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/character1-2016-good-smile-company/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/niconico-choukaigi-2016/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/niconico-choukaigi-2016/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3337/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3337/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/anime-central-2/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/anime-central-2/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/visual-arts-expo/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/visual-arts-expo/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/anime-expo-2016/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/anime-expo-2016/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/hatsune-miku-expo-2016-in-taiwan-special-exhibition/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/hatsune-miku-expo-2016-in-taiwan-special-exhibition/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3361/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3361/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3376/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3376/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/wonder-festival-2016-summer/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/wonder-festival-2016-summer/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3384/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3384/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/hong-kong-toy-festival-2016/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/hong-kong-toy-festival-2016/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/c3-charaexpo-2016/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/c3-charaexpo-2016/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3395/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3395/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3396/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3396/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/san-diego-comic-con-2016/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/san-diego-comic-con-2016/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3428/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3428/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3435/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3435/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/otakon/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/otakon/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/comic-market-90/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/comic-market-90/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3453/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3453/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/smash-sydney-manga-and-anime-show/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/smash-sydney-manga-and-anime-show/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3482/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3482/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3500/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3500/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3501/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3501/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3509/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3509/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/magical-mirai-2016/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/magical-mirai-2016/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/new-york-comic-con-3/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/new-york-comic-con-3/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/max-factory-figure-exhibition-2016-2016-09-22-10-04-2/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/max-factory-figure-exhibition-2016-2016-09-22-10-04-2/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3541/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3541/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/akibafest/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/akibafest/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/mcm-london-comic-con-2/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/mcm-london-comic-con-2/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3568/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3568/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/anime-festival-asia-singapore-2016/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/anime-festival-asia-singapore-2016/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3601/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3601/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3632/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3632/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/c3-in-hongkong-2017/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/c3-in-hongkong-2017/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3649/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3649/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3674/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3674/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3675/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3675/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/sakura-con-2017/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/sakura-con-2017/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3724/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3724/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3738/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3738/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/mcm-london-comic-con-2017-2/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/mcm-london-comic-con-2017-2/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/anime-central-3/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/anime-central-3/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3752/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3752/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/hong-kong-toy-festival-2017/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/hong-kong-toy-festival-2017/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3767/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3767/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/anime-expo-2017/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/anime-expo-2017/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3777/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3777/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/japan-expo-2017/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/japan-expo-2017/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3798/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3798/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3808/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3808/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/comic-con-seoul-2017/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/comic-con-seoul-2017/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3846/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3846/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3852/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3852/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/battle-of-the-toys-2017/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/battle-of-the-toys-2017/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/gamescom-2017/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/gamescom-2017/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/charaexpo-2017/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/charaexpo-2017/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-3933/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-3933/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/new-york-comic-con-2017/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/new-york-comic-con-2017/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/lucca-comics-games-2017/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/lucca-comics-games-2017/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/mcm-london-comic-con-2017-3/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/mcm-london-comic-con-2017-3/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/madman-anime-festival-melbourne-2017/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/madman-anime-festival-melbourne-2017/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-4025/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-4025/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-4027/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-4027/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-4026/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-4026/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/c3-afa-singapore-2017/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/c3-afa-singapore-2017/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-4071/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-4071/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/good-smile-company-popup-store/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/good-smile-company-popup-store/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-4110/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-4110/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-4116/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-4116/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/2018-taipei-international-comic-animation-festival/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/2018-taipei-international-comic-animation-festival/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-4124/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-4124/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/c3afa-hong-kong-2018/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/c3afa-hong-kong-2018/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/madman-anime-festival-perth-2018/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/madman-anime-festival-perth-2018/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/asobi-carnival-2018/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/asobi-carnival-2018/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/leipzig-book-fair/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/leipzig-book-fair/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-4176/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-4176/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/bait-x-gsc-pop-up-shop/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/bait-x-gsc-pop-up-shop/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/thailand-comic-con-2018-x-bangkok-comic-con-2018/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/thailand-comic-con-2018-x-bangkok-comic-con-2018/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/thailand-toy-expo-2018/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/thailand-toy-expo-2018/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/japan-day-japan-tag-dusseldorfnrw-2018/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/japan-day-japan-tag-dusseldorfnrw-2018/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-4329/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-4329/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/a-kon/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/a-kon/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/bilibili-world-2018/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/bilibili-world-2018/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-4455/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-4455/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-4531/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-4531/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/c3-anime-festival-asia-singapore-2018/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/c3-anime-festival-asia-singapore-2018/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/comic-fiesta-2018/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/comic-fiesta-2018/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-4760/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-4760/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/c3afa-hong-kong-2019/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/c3afa-hong-kong-2019/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/leipzig-book-fair-manga-comic-con/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/leipzig-book-fair-manga-comic-con/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/madman-anime-festival-sydney-2019/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/madman-anime-festival-sydney-2019/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/good-smile-company-only-shop-in-animate-bangkok/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/good-smile-company-only-shop-in-animate-bangkok/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/thailand-toy-expo-2019/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/thailand-toy-expo-2019/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/miku-expo-2019-in-taiwan-exhibition-workshop/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/miku-expo-2019-in-taiwan-exhibition-workshop/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-4875/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-4875/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/mcm-london-comic-con-4/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/mcm-london-comic-con-4/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/dokomi/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/dokomi/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-4928/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-4928/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/hong-kong-toy-festival-2019/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/hong-kong-toy-festival-2019/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/i-love-anisong-matsuri-malaysia-2019/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/i-love-anisong-matsuri-malaysia-2019/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/tagcc-malaysia-2019/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/tagcc-malaysia-2019/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/japan-expo-2019/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/japan-expo-2019/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-4943/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-4943/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/toycon-ph-2019-the-philippine-toys-hobbies-and-collectible-convention/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/toycon-ph-2019-the-philippine-toys-hobbies-and-collectible-convention/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/comic-con-seoul-2019/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/comic-con-seoul-2019/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/gamescom-2019/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/gamescom-2019/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/animangaki-2019/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/animangaki-2019/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/comic-fiesta-mini-penang-2019/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/comic-fiesta-mini-penang-2019/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/battle-of-the-toys-2019/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/battle-of-the-toys-2019/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/cosplay-mania-2019/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/cosplay-mania-2019/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/madman-anime-festival-perth-2019/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/madman-anime-festival-perth-2019/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/mcm-london-comic-con-5/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/mcm-london-comic-con-5/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/anime-nyc-2019/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/anime-nyc-2019/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/anime-x-game-festival-2019/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/anime-x-game-festival-2019/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/comic-fiesta-2019/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/comic-fiesta-2019/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-5360/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-5360/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/good-smile-x-figuya-pop-up-store-berlin-2/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/good-smile-x-figuya-pop-up-store-berlin-2/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-5430/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-5430/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-5468/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-5468/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-5531/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-5531/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-5780/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-5780/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/tica2021/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/tica2021/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/gamersheek-x-good-smile-pop-up-store-glasgow/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/gamersheek-x-good-smile-pop-up-store-glasgow/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/tw21s/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/tw21s/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/smile-fest-vol-1/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/smile-fest-vol-1/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-6014/",
+      "error": "HTTPSConnectionPool(host='event.goodsmile.info', port=443): Max retries exceeded with url: /event/event-6014/ (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/mcm-london-comic-con-6/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/mcm-london-comic-con-6/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-6134/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-6134/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/tica2022/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/tica2022/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/tcca2022/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/tcca2022/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/ccpa2022/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/ccpa2022/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/x-bomber-exhibition-2022/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/x-bomber-exhibition-2022/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/kica2022/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/kica2022/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/hololive-english-1st-concert-connect-the-world-supported-by-bushiroad/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/hololive-english-1st-concert-connect-the-world-supported-by-bushiroad/"
+    },
+    {
+      "url": "https://event.goodsmile.info/event/event-7050/",
+      "error": "404 Client Error: Not Found for url: https://event.goodsmile.info/event/event-7050/"
+    }
+  ]
+}

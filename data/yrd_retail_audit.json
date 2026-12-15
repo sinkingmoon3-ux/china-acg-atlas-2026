@@ -1,0 +1,21 @@
+{
+  "source": "https://wechat.bandainamcotoyshobbysh.com/H5/store.php?id=367",
+  "endpoint": "POST /H5/getActivityStore; ntype=367; no location or identity sent",
+  "retrieved_at": "2026-12-04",
+  "national_source_records": 1234,
+  "yrd_records": 443,
+  "types": {
+    "general_retail": 343,
+    "acg_store": 29,
+    "toy_collection": 71
+  },
+  "provinces": {
+    "江苏省": 74,
+    "浙江省": 45,
+    "安徽省": 28,
+    "上海市": 296
+  },
+  "missing_coordinates": [],
+  "raw_data_sha256": "6429db2c3df19cf84b35a8238fd65eff3731bd009f9e050c319906ab0e876ef9",
+  "note": "地图位置是发布方自动定位结果，不是本项目逐点认证；未发布aek等无关字段。"
+}

@@ -1,0 +1,2479 @@
+{
+  "杭州国际博览中心": {
+    "error": "SSLError"
+  },
+  "杭州大会展中心": [
+    {
+      "place_id": 223758615,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1133681396,
+      "lat": "30.2740961",
+      "lon": "120.4146760",
+      "category": "amenity",
+      "type": "exhibition_centre",
+      "place_rank": 30,
+      "importance": 6.254596780341829e-05,
+      "addresstype": "amenity",
+      "name": "杭州大会展中心",
+      "display_name": "杭州大会展中心, 滨江二路, 南阳街道, 萧山区, 杭州市, 浙江省, 311215, 中国",
+      "boundingbox": [
+        "30.2706026",
+        "30.2763746",
+        "120.4104062",
+        "120.4183778"
+      ]
+    },
+    {
+      "place_id": 223842669,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 776023296,
+      "lat": "30.2733793",
+      "lon": "120.4074772",
+      "category": "building",
+      "type": "train_station",
+      "place_rank": 30,
+      "importance": 6.254596780341829e-05,
+      "addresstype": "building",
+      "name": "杭州大会展中心",
+      "display_name": "杭州大会展中心, 会展南路, 南阳街道, 萧山区, 杭州市, 浙江省, 311215, 中国",
+      "boundingbox": [
+        "30.2727709",
+        "30.2739125",
+        "120.4063985",
+        "120.4084887"
+      ]
+    },
+    {
+      "place_id": 223745942,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 5024132502,
+      "lat": "30.2734271",
+      "lon": "120.4074317",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 6.254596780341829e-05,
+      "addresstype": "railway",
+      "name": "杭州大会展中心",
+      "display_name": "杭州大会展中心, 会展南路, 南阳街道, 萧山区, 杭州市, 浙江省, 311215, 中国",
+      "boundingbox": [
+        "30.2733771",
+        "30.2734771",
+        "120.4073817",
+        "120.4074817"
+      ]
+    }
+  ],
+  "杭州白马湖国际会展中心": [
+    {
+      "place_id": 224130581,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 338995647,
+      "lat": "30.1637006",
+      "lon": "120.1981760",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08006254596780343,
+      "addresstype": "commercial",
+      "name": "杭州白马湖国际会展中心",
+      "display_name": "杭州白马湖国际会展中心, 长河街道, 滨江区, 杭州市, 浙江省, 中国",
+      "boundingbox": [
+        "30.1618325",
+        "30.1655502",
+        "120.1957020",
+        "120.2001112"
+      ]
+    }
+  ],
+  "杭州顺丰创新中心": [
+    {
+      "place_id": 223871786,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 573104383,
+      "lat": "30.3463729",
+      "lon": "120.1452468",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08006254596780343,
+      "addresstype": "commercial",
+      "name": "顺丰创新中心",
+      "display_name": "顺丰创新中心, 康桥街道, 拱墅区, 杭州市, 浙江省, 中国",
+      "boundingbox": [
+        "30.3454408",
+        "30.3470601",
+        "120.1430011",
+        "120.1473287"
+      ]
+    }
+  ],
+  "杭州工联CC": [
+    {
+      "place_id": 222558225,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 29993237,
+      "lat": "30.2569761",
+      "lon": "120.1599884",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 6.254596780341829e-05,
+      "addresstype": "shop",
+      "name": "工联CC",
+      "display_name": "工联CC, 龙翔路, 东坡路社区, 湖滨街道, 上城区, 杭州市, 浙江省, 310006, 中国",
+      "boundingbox": [
+        "30.2564967",
+        "30.2576349",
+        "120.1596002",
+        "120.1603586"
+      ]
+    }
+  ],
+  "杭州湖滨银泰in77": [
+    {
+      "place_id": 223875130,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1110196946,
+      "lat": "30.2556677",
+      "lon": "120.1588264",
+      "category": "landuse",
+      "type": "retail",
+      "place_rank": 24,
+      "importance": 0.08006254596780343,
+      "addresstype": "retail",
+      "name": "湖滨银泰·IN77",
+      "display_name": "湖滨银泰·IN77, 吴山路社区, 湖滨街道, 上城区, 杭州市, 浙江省, 中国",
+      "boundingbox": [
+        "30.2528503",
+        "30.2578041",
+        "120.1569232",
+        "120.1604825"
+      ]
+    }
+  ],
+  "杭州湖滨88": [],
+  "杭州来福士中心": [
+    {
+      "place_id": 223790327,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 674574871,
+      "lat": "30.2688753",
+      "lon": "120.0842009",
+      "category": "building",
+      "type": "commercial",
+      "place_rank": 30,
+      "importance": 6.254596780341829e-05,
+      "addresstype": "building",
+      "name": "西溪喜来登度假酒店国际会议中心",
+      "display_name": "西溪喜来登度假酒店国际会议中心, 西溪喜来登环路, 西溪天堂, 沈家湾, 蒋村街道, 西湖区, 杭州市, 浙江省, 310013, 中国",
+      "boundingbox": [
+        "30.2686013",
+        "30.2692075",
+        "120.0839062",
+        "120.0844938"
+      ]
+    }
+  ],
+  "杭州澳都大酒店": [
+    {
+      "place_id": 222623247,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1169646201,
+      "lat": "30.3118573",
+      "lon": "120.2612205",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08006254596780343,
+      "addresstype": "commercial",
+      "name": "澳都大酒店",
+      "display_name": "澳都大酒店, 九堡, 九堡街道, 上城区, 杭州市, 浙江省, 中国",
+      "boundingbox": [
+        "30.3115970",
+        "30.3121013",
+        "120.2607636",
+        "120.2616687"
+      ]
+    }
+  ],
+  "杭州龙禧福朋喜来登酒店": [
+    {
+      "place_id": 224131215,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 113467395,
+      "lat": "30.1821503",
+      "lon": "120.1444245",
+      "category": "tourism",
+      "type": "hotel",
+      "place_rank": 30,
+      "importance": 6.254596780341829e-05,
+      "addresstype": "tourism",
+      "name": "龙禧福朋喜来登酒店",
+      "display_name": "龙禧福朋喜来登酒店, 868, 东信大道, 浦沿街道, 滨江区, 杭州市, 浙江省, 310053, 中国",
+      "boundingbox": [
+        "30.1818358",
+        "30.1825021",
+        "120.1440707",
+        "120.1447782"
+      ]
+    }
+  ],
+  "杭州爱丽芬城堡": [],
+  "杭州西溪喜来登": [
+    {
+      "place_id": 223752297,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 9373578,
+      "lat": "30.2700551",
+      "lon": "120.0834779",
+      "category": "tourism",
+      "type": "hotel",
+      "place_rank": 30,
+      "importance": 6.254596780341829e-05,
+      "addresstype": "tourism",
+      "name": "杭州西溪喜来登度假大酒店",
+      "display_name": "杭州西溪喜来登度假大酒店, 1, 西溪喜来登环路, 西溪天堂, 沈家湾, 蒋村街道, 西湖区, 杭州市, 浙江省, 310030, 中国",
+      "boundingbox": [
+        "30.2694120",
+        "30.2706781",
+        "120.0827213",
+        "120.0852243"
+      ]
+    }
+  ],
+  "杭州奥体中心体育馆": [],
+  "南京国际博览中心": [
+    {
+      "place_id": 224678922,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1081027764,
+      "lat": "31.9947353",
+      "lon": "118.7093827",
+      "category": "amenity",
+      "type": "exhibition_centre",
+      "place_rank": 30,
+      "importance": 7.320592050045041e-05,
+      "addresstype": "amenity",
+      "name": "南京国际博览中心",
+      "display_name": "南京国际博览中心, 江东中路, 沙洲街道, 建邺区, 南京市, 江苏省, 210019, 中国",
+      "boundingbox": [
+        "31.9901388",
+        "31.9998481",
+        "118.7069402",
+        "118.7142737"
+      ]
+    }
+  ],
+  "南京国际展览中心": [
+    {
+      "place_id": 220404502,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 91203399,
+      "lat": "32.0768592",
+      "lon": "118.8037973",
+      "category": "amenity",
+      "type": "conference_centre",
+      "place_rank": 30,
+      "importance": 7.320592050045041e-05,
+      "addresstype": "amenity",
+      "name": "南京国际会议展览中心",
+      "display_name": "南京国际会议展览中心, 龙蟠路, 锁金村街道, 玄武区, 南京市, 江苏省, 210016, 中国",
+      "boundingbox": [
+        "32.0753198",
+        "32.0779586",
+        "118.8027217",
+        "118.8049293"
+      ]
+    }
+  ],
+  "南京太阳宫": [
+    {
+      "place_id": 220734767,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 308848178,
+      "lat": "32.0666881",
+      "lon": "118.8083227",
+      "category": "amenity",
+      "type": "community_centre",
+      "place_rank": 30,
+      "importance": 7.320592050045041e-05,
+      "addresstype": "amenity",
+      "name": "太阳宫",
+      "display_name": "太阳宫, 环湖路, 锁金村街道, 玄武区, 南京市, 江苏省, 210016, 中国",
+      "boundingbox": [
+        "32.0661016",
+        "32.0670868",
+        "118.8075896",
+        "118.8090487"
+      ]
+    }
+  ],
+  "南京鹏欣水游城": [
+    {
+      "place_id": 219887780,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 155905068,
+      "lat": "32.0257240",
+      "lon": "118.7806465",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 7.320592050045041e-05,
+      "addresstype": "shop",
+      "name": "鹏欣·水游城",
+      "display_name": "鹏欣·水游城, 1号, 建康路, 洪武路街道, 秦淮区, 南京市, 江苏省, 210001, 中国",
+      "boundingbox": [
+        "32.0252218",
+        "32.0262260",
+        "118.7802301",
+        "118.7813759"
+      ]
+    }
+  ],
+  "南京新街口百货商店": [
+    {
+      "place_id": 229378488,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 155883007,
+      "lat": "32.0428675",
+      "lon": "118.7792745",
+      "category": "shop",
+      "type": "department_store",
+      "place_rank": 30,
+      "importance": 0.1679799034751623,
+      "addresstype": "shop",
+      "name": "南京新百",
+      "display_name": "南京新百, 1, 中山南路, 新街口地下商业中心, 五老村街道, 秦淮区, 南京市, 江苏省, 210005, 中国",
+      "boundingbox": [
+        "32.0421036",
+        "32.0436200",
+        "118.7790764",
+        "118.7801918"
+      ]
+    }
+  ],
+  "南京KUMOLL": [],
+  "南京世纪缘湖滨花园酒店": [
+    {
+      "place_id": 225654329,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4773386111,
+      "lat": "31.7490460",
+      "lon": "117.2249025",
+      "category": "tourism",
+      "type": "hotel",
+      "place_rank": 30,
+      "importance": 6.629205767905726e-05,
+      "addresstype": "tourism",
+      "name": "维也纳智好酒店",
+      "display_name": "维也纳智好酒店, 1720, 紫蓬路, 锦绣城市之光商业区, 锦绣社区, 合肥经济技术开发区, 蜀山区, 合肥市, 安徽省, 230601, 中国",
+      "boundingbox": [
+        "31.7489960",
+        "31.7490960",
+        "117.2248525",
+        "117.2249525"
+      ]
+    },
+    {
+      "place_id": 224952349,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12299242001,
+      "lat": "31.7752046",
+      "lon": "117.3130560",
+      "category": "tourism",
+      "type": "hotel",
+      "place_rank": 30,
+      "importance": 6.629205767905726e-05,
+      "addresstype": "tourism",
+      "name": "亚朵酒店",
+      "display_name": "亚朵酒店, 花园大道, 滨湖南丽湾, 骆岗街道, 包河区, 合肥市, 安徽省, 230051, 中国",
+      "boundingbox": [
+        "31.7751546",
+        "31.7752546",
+        "117.3130060",
+        "117.3131060"
+      ]
+    }
+  ],
+  "南京御和园大酒店": [
+    {
+      "place_id": 224935202,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 222091069,
+      "lat": "28.6856077",
+      "lon": "115.8546759",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 6.716639963373797e-05,
+      "addresstype": "building",
+      "name": "江西泰耐克大酒店",
+      "display_name": "江西泰耐克大酒店, 世贸路, 博能中心, 丰和花园社区, 沙井街道, 岭口村, 红谷滩区, 南昌市, 江西省, 330038, 中国",
+      "boundingbox": [
+        "28.6852558",
+        "28.6860419",
+        "115.8539099",
+        "115.8554649"
+      ]
+    },
+    {
+      "place_id": 224504973,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4773386111,
+      "lat": "31.7490460",
+      "lon": "117.2249025",
+      "category": "tourism",
+      "type": "hotel",
+      "place_rank": 30,
+      "importance": 6.629205767905726e-05,
+      "addresstype": "tourism",
+      "name": "维也纳智好酒店",
+      "display_name": "维也纳智好酒店, 1720, 紫蓬路, 锦绣城市之光商业区, 锦绣社区, 合肥经济技术开发区, 蜀山区, 合肥市, 安徽省, 230601, 中国",
+      "boundingbox": [
+        "31.7489960",
+        "31.7490960",
+        "117.2248525",
+        "117.2249525"
+      ]
+    },
+    {
+      "place_id": 224618186,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6046875978,
+      "lat": "31.8560364",
+      "lon": "117.2192688",
+      "category": "tourism",
+      "type": "hotel",
+      "place_rank": 30,
+      "importance": 6.629205767905726e-05,
+      "addresstype": "tourism",
+      "name": "智选假日酒店",
+      "display_name": "智选假日酒店, 656, 长江西路辅路, 蜀山社区, 七里塘社区, 西园街道, 蜀山区, 合肥市, 安徽省, 230000, 中国",
+      "boundingbox": [
+        "31.8559864",
+        "31.8560864",
+        "117.2192188",
+        "117.2193188"
+      ]
+    }
+  ],
+  "南京江宁金鹰": [
+    {
+      "place_id": 225346222,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 627967038,
+      "lat": "31.9341496",
+      "lon": "118.8149048",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08007320592050046,
+      "addresstype": "commercial",
+      "name": "金鹰",
+      "display_name": "金鹰, 秣陵街道, 江宁区, 南京市, 江苏省, 中国",
+      "boundingbox": [
+        "31.9331477",
+        "31.9353733",
+        "118.8137021",
+        "118.8160174"
+      ]
+    }
+  ],
+  "苏州国际博览中心": [
+    {
+      "place_id": 224663623,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 510640684,
+      "lat": "31.3252455",
+      "lon": "120.7044432",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08006827573052565,
+      "addresstype": "commercial",
+      "name": "苏州国际博览中心",
+      "display_name": "苏州国际博览中心, 湖东社工委, 金鸡湖街道, 苏州工业园区, 苏州市, 江苏省, 中国",
+      "boundingbox": [
+        "31.3232681",
+        "31.3273010",
+        "120.7002640",
+        "120.7066604"
+      ]
+    }
+  ],
+  "苏州尹山湖美术馆": [
+    {
+      "place_id": 224223111,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 4477348,
+      "lat": "30.2326822",
+      "lon": "120.1525878",
+      "category": "highway",
+      "type": "tertiary",
+      "place_rank": 26,
+      "importance": 0.05339587930113676,
+      "addresstype": "tertiary",
+      "name": "美术馆街",
+      "display_name": "美术馆街, 阔石板, 西湖街道, 西湖区, 杭州市, 浙江省, 310002, 中国",
+      "boundingbox": [
+        "30.2321039",
+        "30.2326953",
+        "120.1508254",
+        "120.1542593"
+      ]
+    },
+    {
+      "place_id": 422482352,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 453029015,
+      "lat": "30.2340163",
+      "lon": "120.1526977",
+      "category": "highway",
+      "type": "service",
+      "place_rank": 27,
+      "importance": 0.04006254596780345,
+      "addresstype": "road",
+      "name": "美术馆后街",
+      "display_name": "美术馆后街, 阔石板, 西湖街道, 西湖区, 杭州市, 浙江省, 310002, 中国",
+      "boundingbox": [
+        "30.2324651",
+        "30.2340527",
+        "120.1506669",
+        "120.1533944"
+      ]
+    },
+    {
+      "place_id": 224680872,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1240360309,
+      "lat": "31.2386067",
+      "lon": "120.6765064",
+      "category": "amenity",
+      "type": "arts_centre",
+      "place_rank": 30,
+      "importance": 6.82757305256278e-05,
+      "addresstype": "amenity",
+      "name": "苏州市尹山湖美术馆",
+      "display_name": "苏州市尹山湖美术馆, 尹山湖西路, 尹山社区, 郭巷街道, 吴中区, 苏州市, 江苏省, 215124, 中国",
+      "boundingbox": [
+        "31.2383183",
+        "31.2388721",
+        "120.6761657",
+        "120.6768657"
+      ]
+    }
+  ],
+  "苏州金地广场": [
+    {
+      "place_id": 224872913,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 595988725,
+      "lat": "30.3420839",
+      "lon": "120.0772424",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08006254596780343,
+      "addresstype": "commercial",
+      "name": "金地广场",
+      "display_name": "金地广场, 良渚街道, 余杭区, 杭州市, 浙江省, 中国",
+      "boundingbox": [
+        "30.3409866",
+        "30.3432598",
+        "120.0759704",
+        "120.0785131"
+      ]
+    }
+  ],
+  "苏州星悦汇": [
+    {
+      "place_id": 224937926,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13744531558,
+      "lat": "31.5513647",
+      "lon": "121.1370979",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 6.82757305256278e-05,
+      "addresstype": "highway",
+      "name": "岳星村会所",
+      "display_name": "岳星村会所, 邢巷线, 岳王, 沙溪镇, 太仓市, 苏州市, 江苏省, 215413, 中国",
+      "boundingbox": [
+        "31.5513147",
+        "31.5514147",
+        "121.1370479",
+        "121.1371479"
+      ]
+    }
+  ],
+  "合肥滨湖国际会展中心": [
+    {
+      "place_id": 224948491,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 367458762,
+      "lat": "31.7536305",
+      "lon": "117.2914350",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08006629205767907,
+      "addresstype": "commercial",
+      "name": "滨湖国际会展中心",
+      "display_name": "滨湖国际会展中心, 驷佩塘街道, 滨湖新区, 包河区, 合肥市, 安徽省, 中国",
+      "boundingbox": [
+        "31.7521476",
+        "31.7579900",
+        "117.2862362",
+        "117.2966363"
+      ]
+    }
+  ],
+  "安徽国际会展中心": [
+    {
+      "place_id": 224612917,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1117848554,
+      "lat": "31.7829604",
+      "lon": "117.2184219",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08006629205767907,
+      "addresstype": "commercial",
+      "name": "安徽国际会展中心",
+      "display_name": "安徽国际会展中心, 莲花社区, 合肥经济技术开发区, 蜀山区, 合肥市, 安徽省, 中国",
+      "boundingbox": [
+        "31.7813363",
+        "31.7846489",
+        "117.2163825",
+        "117.2205170"
+      ]
+    }
+  ],
+  "合肥百盛": [
+    {
+      "place_id": 224706637,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 1068738515,
+      "lat": "31.8662444",
+      "lon": "117.2890173",
+      "category": "shop",
+      "type": "department_store",
+      "place_rank": 30,
+      "importance": 6.629205767905726e-05,
+      "addresstype": "shop",
+      "name": "百盛百货",
+      "display_name": "百盛百货, 中市逍遥街, 九狮桥社区, 逍遥津街道, 庐阳区, 合肥市, 安徽省, 230009, 中国",
+      "boundingbox": [
+        "31.8661944",
+        "31.8662944",
+        "117.2889673",
+        "117.2890673"
+      ]
+    }
+  ],
+  "合肥之心城": [
+    {
+      "place_id": 224608863,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 804230179,
+      "lat": "31.8562922",
+      "lon": "117.2518819",
+      "category": "landuse",
+      "type": "retail",
+      "place_rank": 24,
+      "importance": 0.08006629205767907,
+      "addresstype": "retail",
+      "name": "之心城",
+      "display_name": "之心城, 杏林社区, 三里庵街道, 蜀山区, 合肥市, 安徽省, 中国",
+      "boundingbox": [
+        "31.8549714",
+        "31.8571749",
+        "117.2508719",
+        "117.2530040"
+      ]
+    }
+  ],
+  "合肥银泰中心": [
+    {
+      "place_id": 224597385,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 885716105,
+      "lat": "31.8647165",
+      "lon": "117.2859646",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08006629205767907,
+      "addresstype": "commercial",
+      "name": "银泰中心",
+      "display_name": "银泰中心, 逍遥津街道, 庐阳区, 合肥市, 安徽省, 中国",
+      "boundingbox": [
+        "31.8637822",
+        "31.8654353",
+        "117.2845100",
+        "117.2874825"
+      ]
+    },
+    {
+      "place_id": 224670733,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 465584045,
+      "lat": "31.8647000",
+      "lon": "117.2873010",
+      "category": "highway",
+      "type": "pedestrian",
+      "place_rank": 26,
+      "importance": 0.0533996253910124,
+      "addresstype": "pedestrian",
+      "name": "银泰中心",
+      "display_name": "银泰中心, 九狮桥社区, 逍遥津街道, 庐阳区, 合肥市, 安徽省, 230061, 中国",
+      "boundingbox": [
+        "31.8640343",
+        "31.8653729",
+        "117.2856989",
+        "117.2874245"
+      ]
+    },
+    {
+      "place_id": 225277462,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 330487558,
+      "lat": "31.8647728",
+      "lon": "117.2864759",
+      "category": "building",
+      "type": "commercial",
+      "place_rank": 30,
+      "importance": 6.629205767905726e-05,
+      "addresstype": "building",
+      "name": "银泰中心",
+      "display_name": "银泰中心, 九狮桥社区, 逍遥津街道, 庐阳区, 合肥市, 安徽省, 230061, 中国",
+      "boundingbox": [
+        "31.8643397",
+        "31.8652771",
+        "117.2856395",
+        "117.2872996"
+      ]
+    }
+  ],
+  "宁波国际会展中心": [
+    {
+      "place_id": 223600400,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 8699726899,
+      "lat": "29.3224726",
+      "lon": "121.4317357",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 5.77302204928209e-05,
+      "addresstype": "highway",
+      "name": "国际会展中心",
+      "display_name": "国际会展中心, 金水路, 大岙路, 宁海县, 宁波市, 浙江省, 中国",
+      "boundingbox": [
+        "29.3224226",
+        "29.3225226",
+        "121.4316857",
+        "121.4317857"
+      ]
+    }
+  ],
+  "宁波天一广场": [
+    {
+      "place_id": 223842850,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 235790539,
+      "lat": "29.8721131",
+      "lon": "121.5499477",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 0.22274623325780465,
+      "addresstype": "shop",
+      "name": "天一广场",
+      "display_name": "天一广场, 188, 中山东路, 仓水社区, 江厦街道, 海曙区, 宁波市, 浙江省, 315010, 中国",
+      "boundingbox": [
+        "29.8699092",
+        "29.8740945",
+        "121.5469130",
+        "121.5524421"
+      ]
+    }
+  ],
+  "宁波鄞州万达广场": [
+    {
+      "place_id": 223748207,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 115254797,
+      "lat": "29.8281083",
+      "lon": "121.5413838",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 5.77302204928209e-05,
+      "addresstype": "shop",
+      "name": "宁波鄞州万达广场",
+      "display_name": "宁波鄞州万达广场, 999, 四明中路, 后庙社区, 钟公庙街道, 鄞州区, 宁波市, 浙江省, 315100, 中国",
+      "boundingbox": [
+        "29.8271962",
+        "29.8291391",
+        "121.5394087",
+        "121.5444727"
+      ]
+    }
+  ],
+  "宁波东门银泰": [],
+  "宁波天港漫非酒店": [],
+  "温州国际会展中心": [
+    {
+      "place_id": 224563422,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1010343139,
+      "lat": "28.0194177",
+      "lon": "120.7147672",
+      "category": "amenity",
+      "type": "exhibition_centre",
+      "place_rank": 30,
+      "importance": 5.39398794536815e-05,
+      "addresstype": "amenity",
+      "name": "温州市国际会展中心",
+      "display_name": "温州市国际会展中心, 瓯江路, 滨江街道, 鹿城区, 温州市, 浙江省, 325002, 中国",
+      "boundingbox": [
+        "28.0177061",
+        "28.0211710",
+        "120.7131037",
+        "120.7162821"
+      ]
+    },
+    {
+      "place_id": 224432561,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1253692911,
+      "lat": "28.0187417",
+      "lon": "120.7138873",
+      "category": "aeroway",
+      "type": "helipad",
+      "place_rank": 30,
+      "importance": 5.39398794536815e-05,
+      "addresstype": "aeroway",
+      "name": "国际会展中心临时起降点",
+      "display_name": "国际会展中心临时起降点, 江滨东路, 滨江街道, 鹿城区, 温州市, 浙江省, 325002, 中国",
+      "boundingbox": [
+        "28.0186534",
+        "28.0188300",
+        "120.7137872",
+        "120.7139873"
+      ]
+    }
+  ],
+  "温州印象城MEGA": [
+    {
+      "place_id": 231264669,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1034624417,
+      "lat": "27.9873973",
+      "lon": "120.6965202",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.0800539398794537,
+      "addresstype": "commercial",
+      "name": "印象城MEGA",
+      "display_name": "印象城MEGA, 南汇街道, 鹿城区, 温州市, 浙江省, 中国",
+      "boundingbox": [
+        "27.9856347",
+        "27.9895627",
+        "120.6961166",
+        "120.6984505"
+      ]
+    }
+  ],
+  "绍兴金帝银泰城": [
+    {
+      "place_id": 224570320,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1082149612,
+      "lat": "29.9887045",
+      "lon": "120.5762198",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08006468223086897,
+      "addresstype": "commercial",
+      "name": "金帝银泰城",
+      "display_name": "金帝银泰城, 塔山街道, 越城区, 绍兴市, 浙江省, 中国",
+      "boundingbox": [
+        "29.9875042",
+        "29.9900478",
+        "120.5722451",
+        "120.5770303"
+      ]
+    }
+  ],
+  "无锡太湖国际博览中心": [
+    {
+      "place_id": 224320174,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 687900467,
+      "lat": "31.4802832",
+      "lon": "120.3183655",
+      "category": "amenity",
+      "type": "exhibition_centre",
+      "place_rank": 30,
+      "importance": 6.477836270690497e-05,
+      "addresstype": "amenity",
+      "name": "无锡太湖国际博览中心",
+      "display_name": "无锡太湖国际博览中心, 清舒道, 华庄街道, 滨湖区, 无锡市, 江苏省, 214000, 中国",
+      "boundingbox": [
+        "31.4781089",
+        "31.4822698",
+        "120.3160590",
+        "120.3206241"
+      ]
+    }
+  ],
+  "无锡苏宁广场": [
+    {
+      "place_id": 222020846,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 755817174,
+      "lat": "31.5773357",
+      "lon": "120.2983404",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 6.477836270690497e-05,
+      "addresstype": "shop",
+      "name": "苏宁广场",
+      "display_name": "苏宁广场, 新生路, 崇安, 崇安寺街道, 梁溪区, 无锡市, 江苏省, 214000, 中国",
+      "boundingbox": [
+        "31.5765464",
+        "31.5781927",
+        "120.2977134",
+        "120.2989170"
+      ]
+    }
+  ],
+  "常州国际会展中心": [
+    {
+      "place_id": 224993472,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 565997268,
+      "lat": "31.8101714",
+      "lon": "119.9735819",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 5.451056687261795e-05,
+      "addresstype": "building",
+      "name": "常州国际会展中心",
+      "display_name": "常州国际会展中心, 晋陵北路, 三井社区, 三井街道, 新北区, 常州市, 江苏省, 213000, 中国",
+      "boundingbox": [
+        "31.8094255",
+        "31.8109172",
+        "119.9726613",
+        "119.9751918"
+      ]
+    }
+  ],
+  "常州文化广场": [
+    {
+      "place_id": 225218529,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 576083665,
+      "lat": "31.8075160",
+      "lon": "119.9682518",
+      "category": "leisure",
+      "type": "park",
+      "place_rank": 24,
+      "importance": 0.08005451056687263,
+      "addresstype": "park",
+      "name": "常州文化广场",
+      "display_name": "常州文化广场, 府田社区, 三井街道, 新北区, 常州市, 江苏省, 213000, 中国",
+      "boundingbox": [
+        "31.8054559",
+        "31.8096463",
+        "119.9657078",
+        "119.9707755"
+      ]
+    }
+  ],
+  "徐州淮海国际博览中心": [
+    {
+      "place_id": 219172339,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1340342267,
+      "lat": "34.2308504",
+      "lon": "117.2871550",
+      "category": "amenity",
+      "type": "exhibition_centre",
+      "place_rank": 30,
+      "importance": 6.579156176084563e-05,
+      "addresstype": "amenity",
+      "name": "淮海国际博览中心",
+      "display_name": "淮海国际博览中心, 汉源大道, 汉风街道, 云龙区, 徐州市, 江苏省, 221000, 中国",
+      "boundingbox": [
+        "34.2288313",
+        "34.2326938",
+        "117.2810076",
+        "117.2932390"
+      ]
+    }
+  ],
+  "徐州金鹰国际购物中心": [
+    {
+      "place_id": 221088933,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 395910454,
+      "lat": "34.2679851",
+      "lon": "117.1814896",
+      "category": "building",
+      "type": "retail",
+      "place_rank": 30,
+      "importance": 6.579156176084563e-05,
+      "addresstype": "building",
+      "name": "金鹰国际购物中心（彭城广场店）",
+      "display_name": "金鹰国际购物中心（彭城广场店）, 2号, 中山北路, 黄楼街道, 鼓楼区, 徐州市, 江苏省, 221000, 中国",
+      "boundingbox": [
+        "34.2675948",
+        "34.2683571",
+        "117.1802108",
+        "117.1827790"
+      ]
+    }
+  ],
+  "嘉兴国际会展中心": [
+    {
+      "place_id": 224759043,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 644630430,
+      "lat": "30.7391801",
+      "lon": "120.7502132",
+      "category": "amenity",
+      "type": "exhibition_centre",
+      "place_rank": 30,
+      "importance": 5.225223163190688e-05,
+      "addresstype": "amenity",
+      "name": "嘉兴国际会展中心",
+      "display_name": "嘉兴国际会展中心, 会展路, 长水街道, 南湖区, 嘉兴市, 浙江省, 314001, 中国",
+      "boundingbox": [
+        "30.7387706",
+        "30.7396657",
+        "120.7488040",
+        "120.7516854"
+      ]
+    }
+  ],
+  "嘉兴南湖天地": [
+    {
+      "place_id": 224495802,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1144268438,
+      "lat": "30.7572158",
+      "lon": "120.7606873",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 5.225223163190688e-05,
+      "addresstype": "shop",
+      "name": "南湖天地",
+      "display_name": "南湖天地, 南湖路, 子城社区, 南湖街道, 南湖区, 嘉兴市, 浙江省, 314000, 中国",
+      "boundingbox": [
+        "30.7535788",
+        "30.7609315",
+        "120.7573447",
+        "120.7632047"
+      ]
+    }
+  ],
+  "义乌国际博览中心": [
+    {
+      "place_id": 221342180,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 585065310,
+      "lat": "29.3153282",
+      "lon": "120.1087004",
+      "category": "amenity",
+      "type": "exhibition_centre",
+      "place_rank": 30,
+      "importance": 6.617914091702171e-05,
+      "addresstype": "amenity",
+      "name": "义乌市国际博览中心",
+      "display_name": "义乌市国际博览中心, 宗泽东路, 江东街道, 义乌市, 金华市, 浙江省, 中国",
+      "boundingbox": [
+        "29.3133807",
+        "29.3172320",
+        "120.1068727",
+        "120.1095344"
+      ]
+    }
+  ],
+  "义乌之心": [
+    {
+      "place_id": 221370018,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1085819393,
+      "lat": "29.3118570",
+      "lon": "120.0686458",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 6.617914091702171e-05,
+      "addresstype": "shop",
+      "name": "义乌之心",
+      "display_name": "义乌之心, 新马路, 稠城街道, 义乌市, 金华市, 浙江省, 中国",
+      "boundingbox": [
+        "29.3104422",
+        "29.3134894",
+        "120.0677935",
+        "120.0694620"
+      ]
+    },
+    {
+      "place_id": 224009907,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 5217358222,
+      "lat": "29.3106188",
+      "lon": "120.0687556",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 6.617914091702171e-05,
+      "addresstype": "shop",
+      "name": "义乌之心",
+      "display_name": "义乌之心, 工人北路, 稠城街道, 义乌市, 金华市, 浙江省, 中国",
+      "boundingbox": [
+        "29.3105688",
+        "29.3106688",
+        "120.0687056",
+        "120.0688056"
+      ]
+    }
+  ],
+  "芜湖宜居国际博览中心": [],
+  "芜湖苏宁广场": [
+    {
+      "place_id": 224647394,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 422790831,
+      "lat": "31.3306704",
+      "lon": "118.3618818",
+      "category": "building",
+      "type": "commercial",
+      "place_rank": 30,
+      "importance": 5.152285038524479e-05,
+      "addresstype": "building",
+      "name": "苏宁广场",
+      "display_name": "苏宁广场, 中和路, 范罗山街道, 镜湖区, 芜湖市, 安徽省, 241003, 中国",
+      "boundingbox": [
+        "31.3302476",
+        "31.3313805",
+        "118.3613522",
+        "118.3625618"
+      ]
+    }
+  ],
+  "阜阳商厦时代广场": [],
+  "泰州大卫茂": [
+    {
+      "place_id": 224721811,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 833191434,
+      "lat": "31.8448564",
+      "lon": "117.3613548",
+      "category": "amenity",
+      "type": "college",
+      "place_rank": 30,
+      "importance": 6.629205767905726e-05,
+      "addresstype": "amenity",
+      "name": "安徽财贸职业学院 (东区)",
+      "display_name": "安徽财贸职业学院 (东区), 和平路, 兴泰苑, 大兴镇, 瑶海区, 合肥市, 安徽省, 230051, 中国",
+      "boundingbox": [
+        "31.8436784",
+        "31.8466989",
+        "117.3592626",
+        "117.3628545"
+      ]
+    },
+    {
+      "place_id": 224586354,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 846175290,
+      "lat": "31.7637215",
+      "lon": "117.2297704",
+      "category": "amenity",
+      "type": "college",
+      "place_rank": 30,
+      "importance": 6.629205767905726e-05,
+      "addresstype": "amenity",
+      "name": "安徽经济贸易职业技术学校",
+      "display_name": "安徽经济贸易职业技术学校, 耕耘路, 红莲园居民委员会, 莲花社区, 合肥经济技术开发区, 蜀山区, 合肥市, 安徽省, 230601, 中国",
+      "boundingbox": [
+        "31.7618944",
+        "31.7649627",
+        "117.2272877",
+        "117.2305873"
+      ]
+    },
+    {
+      "place_id": 224578083,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 847139350,
+      "lat": "31.7398654",
+      "lon": "117.2050851",
+      "category": "amenity",
+      "type": "school",
+      "place_rank": 30,
+      "importance": 6.629205767905726e-05,
+      "addresstype": "amenity",
+      "name": "合肥工贸高级技工学校",
+      "display_name": "合肥工贸高级技工学校, 汤口路, 方兴居民委员会, 锦绣社区, 合肥经济技术开发区, 蜀山区, 合肥市, 安徽省, 230601, 中国",
+      "boundingbox": [
+        "31.7384882",
+        "31.7411277",
+        "117.2036783",
+        "117.2065168"
+      ]
+    }
+  ],
+  "镇江苏宁广场": [
+    {
+      "place_id": 219993957,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 333534931,
+      "lat": "32.2061619",
+      "lon": "119.4477227",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 6.278248264281708e-05,
+      "addresstype": "shop",
+      "name": "苏宁广场",
+      "display_name": "苏宁广场, 市政路, 健康路街道, 京口区, 镇江市, 江苏省, 212000, 中国",
+      "boundingbox": [
+        "32.2053777",
+        "32.2068075",
+        "119.4468838",
+        "119.4486165"
+      ]
+    }
+  ],
+  "扬州京华城": [
+    {
+      "place_id": 220618526,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1327814293,
+      "lat": "32.3848718",
+      "lon": "119.3584071",
+      "category": "highway",
+      "type": "secondary",
+      "place_rank": 26,
+      "importance": 0.053398258182650454,
+      "addresstype": "secondary",
+      "name": "京华城路",
+      "display_name": "京华城路, 新盛街道, 邗江区, 扬州市, 江苏省, 225100, 中国",
+      "boundingbox": [
+        "32.3846194",
+        "32.3851148",
+        "119.3555442",
+        "119.3612712"
+      ]
+    }
+  ],
+  "南通国际会展中心": [
+    {
+      "place_id": 224631809,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1186886093,
+      "lat": "31.9713296",
+      "lon": "120.9298320",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08006424582284273,
+      "addresstype": "commercial",
+      "name": "南通国际会展中心",
+      "display_name": "南通国际会展中心, 南通创新区, 南通经济技术开发区, 崇川区, 南通市, 江苏省, 226000, 中国",
+      "boundingbox": [
+        "31.9703489",
+        "31.9725924",
+        "120.9285092",
+        "120.9311217"
+      ]
+    }
+  ],
+  "湖州太湖龙之梦": [
+    {
+      "place_id": 224680826,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 10235157426,
+      "lat": "30.9501118",
+      "lon": "120.0499523",
+      "category": "amenity",
+      "type": "theatre",
+      "place_rank": 30,
+      "importance": 5.469672693975765e-05,
+      "addresstype": "amenity",
+      "name": "龙之梦国际马戏城",
+      "display_name": "龙之梦国际马戏城, 龙之梦大道, 长兴太湖图影旅游度假区, 洪桥镇, 长兴县, 湖州市, 浙江省, 中国",
+      "boundingbox": [
+        "30.9500618",
+        "30.9501618",
+        "120.0499023",
+        "120.0500023"
+      ]
+    },
+    {
+      "place_id": 223860427,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 10235161028,
+      "lat": "30.9532866",
+      "lon": "120.0498831",
+      "category": "tourism",
+      "type": "hotel",
+      "place_rank": 30,
+      "importance": 5.469672693975765e-05,
+      "addresstype": "tourism",
+      "name": "太湖龙之梦动物世界大酒店",
+      "display_name": "太湖龙之梦动物世界大酒店, 龙之梦大道, 长兴太湖图影旅游度假区, 洪桥镇, 长兴县, 湖州市, 浙江省, 中国",
+      "boundingbox": [
+        "30.9532366",
+        "30.9533366",
+        "120.0498331",
+        "120.0499331"
+      ]
+    }
+  ],
+  "上海白玉兰广场": [
+    {
+      "place_id": 222889689,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 520206081,
+      "lat": "31.2510436",
+      "lon": "121.4933498",
+      "category": "landuse",
+      "type": "retail",
+      "place_rank": 24,
+      "importance": 0.08007911268787668,
+      "addresstype": "retail",
+      "name": "白玉兰广场",
+      "display_name": "白玉兰广场, 三角地, 北外滩街道, 虹口区, 上海市, 中国",
+      "boundingbox": [
+        "31.2496742",
+        "31.2524532",
+        "121.4915922",
+        "121.4953308"
+      ]
+    },
+    {
+      "place_id": 227419423,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1209934031,
+      "lat": "31.2069821",
+      "lon": "121.4662776",
+      "category": "place",
+      "type": "square",
+      "place_rank": 25,
+      "importance": 0.06674577935454337,
+      "addresstype": "square",
+      "name": "白玉兰广场",
+      "display_name": "白玉兰广场, 打浦桥, 打浦桥街道, 上海市, 黄浦区, 上海市, 中国",
+      "boundingbox": [
+        "31.2062964",
+        "31.2074631",
+        "121.4657517",
+        "121.4668498"
+      ]
+    },
+    {
+      "place_id": 224793112,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12059836135,
+      "lat": "31.3975591",
+      "lon": "121.4844936",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 5.7354848554162164e-05,
+      "addresstype": "highway",
+      "name": "白玉兰广场",
+      "display_name": "白玉兰广场, 海江路, 友谊路街道, 泗塘村, 宝山区, 上海市, 201900, 中国",
+      "boundingbox": [
+        "31.3975091",
+        "31.3976091",
+        "121.4844436",
+        "121.4845436"
+      ]
+    }
+  ],
+  "上海百联又一城": [
+    {
+      "place_id": 224063429,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 89085669,
+      "lat": "31.3036369",
+      "lon": "121.5112079",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "building",
+      "name": "百联又一城购物中心",
+      "display_name": "百联又一城购物中心, 8, 淞沪路, 五角场, 五角场街道, 杨浦区, 上海市, 200433, 中国",
+      "boundingbox": [
+        "31.3027369",
+        "31.3046774",
+        "121.5104078",
+        "121.5120339"
+      ]
+    }
+  ],
+  "上海静安大悦城": [
+    {
+      "place_id": 224674684,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1157393327,
+      "lat": "31.2459874",
+      "lon": "121.4675060",
+      "category": "landuse",
+      "type": "retail",
+      "place_rank": 24,
+      "importance": 0.08007911268787668,
+      "addresstype": "retail",
+      "name": "大悦城",
+      "display_name": "大悦城, 北站, 北站街道, 静安区, 上海市, 中国",
+      "boundingbox": [
+        "31.2445271",
+        "31.2468796",
+        "121.4668431",
+        "121.4683023"
+      ]
+    }
+  ],
+  "上海新世界城": [
+    {
+      "place_id": 224079760,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 51317339,
+      "lat": "31.2369526",
+      "lon": "121.4690973",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "shop",
+      "name": "新世界城",
+      "display_name": "新世界城, 西藏中路, 定兴社区, 南京东路街道, 上海市, 黄浦区, 上海市, 200001, 中国",
+      "boundingbox": [
+        "31.2363964",
+        "31.2377346",
+        "121.4684057",
+        "121.4697643"
+      ]
+    }
+  ],
+  "上海环球港": [
+    {
+      "place_id": 226178601,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 298481570,
+      "lat": "31.2361198",
+      "lon": "121.4084282",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08007911268787668,
+      "addresstype": "commercial",
+      "name": "环球港购物中心",
+      "display_name": "环球港购物中心, 林家港, 长风新村街道, 普陀区, 上海市, 中国",
+      "boundingbox": [
+        "31.2330180",
+        "31.2386201",
+        "121.4062061",
+        "121.4099536"
+      ]
+    },
+    {
+      "place_id": 222916484,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4458869191,
+      "lat": "31.2363888",
+      "lon": "121.4084809",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "amenity",
+      "name": "顺风港湾环球港店",
+      "display_name": "顺风港湾环球港店, 3300号环球港3楼, 中山北路, 林家港, 长风新村街道, 普陀区, 上海市, 200063, 中国",
+      "boundingbox": [
+        "31.2363388",
+        "31.2364388",
+        "121.4084309",
+        "121.4085309"
+      ]
+    },
+    {
+      "place_id": 224722267,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4761313102,
+      "lat": "31.2337296",
+      "lon": "121.4070754",
+      "category": "shop",
+      "type": "electronics",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "shop",
+      "name": "Apple 环球港",
+      "display_name": "Apple 环球港, 3300, 中山北路, 林家港, 长风新村街道, 普陀区, 上海市, 200063, 中国",
+      "boundingbox": [
+        "31.2336796",
+        "31.2337796",
+        "121.4070254",
+        "121.4071254"
+      ]
+    }
+  ],
+  "上海梅龙镇广场": [
+    {
+      "place_id": 224037468,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 255632383,
+      "lat": "31.2308605",
+      "lon": "121.4522614",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 0.18157831638402872,
+      "addresstype": "shop",
+      "name": "梅龙镇广场",
+      "display_name": "梅龙镇广场, 1038, 南京西路, 张家宅, 王家厍, 石门二路街道, 静安区, 上海市, 200431, 中国",
+      "boundingbox": [
+        "31.2303623",
+        "31.2314524",
+        "121.4515885",
+        "121.4528712"
+      ]
+    }
+  ],
+  "上海木文化博物馆": [],
+  "上海光大会展中心": [],
+  "上海宝丰联大酒店": [],
+  "上海诺宝中心酒店": [],
+  "上海万代南梦宫文化中心": [],
+  "上海智慧湾科创园": [
+    {
+      "place_id": 224782064,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1268438316,
+      "lat": "31.3462450",
+      "lon": "121.4287283",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08007911268787668,
+      "addresstype": "commercial",
+      "name": "智慧湾科创园",
+      "display_name": "智慧湾科创园, 顾村镇, 宝山区, 上海市, 中国",
+      "boundingbox": [
+        "31.3440773",
+        "31.3483749",
+        "121.4265108",
+        "121.4319813"
+      ]
+    }
+  ],
+  "上海展览中心": [
+    {
+      "place_id": 224708883,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 7469147,
+      "lat": "31.2261043",
+      "lon": "121.4480493",
+      "category": "amenity",
+      "type": "exhibition_centre",
+      "place_rank": 30,
+      "importance": 0.41118372170976975,
+      "addresstype": "amenity",
+      "name": "上海展览中心",
+      "display_name": "上海展览中心, 1000, 延安中路, 南京西路街道, 静安区, 上海市, 200040, 中国",
+      "boundingbox": [
+        "31.2251781",
+        "31.2269807",
+        "121.4471390",
+        "121.4498420"
+      ]
+    },
+    {
+      "place_id": 222906689,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 438483942,
+      "lat": "31.2264515",
+      "lon": "121.4483437",
+      "category": "amenity",
+      "type": "exhibition_centre",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "amenity",
+      "name": "上海展览中心",
+      "display_name": "上海展览中心, 1000, 延安中路, 南京西路街道, 静安区, 上海市, 200431, 中国",
+      "boundingbox": [
+        "31.2248504",
+        "31.2286203",
+        "121.4466448",
+        "121.4500003"
+      ]
+    },
+    {
+      "place_id": 223983193,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 10073042347,
+      "lat": "31.2251559",
+      "lon": "121.4487639",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "highway",
+      "name": "上海展览中心",
+      "display_name": "上海展览中心, 延安高架路, 南京西路街道, 静安区, 上海市, 200431, 中国",
+      "boundingbox": [
+        "31.2251059",
+        "31.2252059",
+        "121.4487139",
+        "121.4488139"
+      ]
+    }
+  ],
+  "上海中山公园龙之梦": [],
+  "上海凯德虹口商业中心": [
+    {
+      "place_id": 224780106,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1385623231,
+      "lat": "31.2728480",
+      "lon": "121.4733414",
+      "category": "landuse",
+      "type": "retail",
+      "place_rank": 24,
+      "importance": 0.08007911268787668,
+      "addresstype": "retail",
+      "name": "凯德虹口商业中心",
+      "display_name": "凯德虹口商业中心, 广中路街道, 虹口区, 上海市, 中国",
+      "boundingbox": [
+        "31.2718887",
+        "31.2739296",
+        "121.4721217",
+        "121.4746530"
+      ]
+    }
+  ],
+  "上海金桥啦啦宝都": [],
+  "上海中庚漫游城": [
+    {
+      "place_id": 225027152,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 10647242097,
+      "lat": "31.1327772",
+      "lon": "121.3928568",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "shop",
+      "name": "中庚 · 漫游城",
+      "display_name": "中庚 · 漫游城, 闵虹路, 梅陇镇, 闵行区, 上海市, 201102, 中国",
+      "boundingbox": [
+        "31.1327272",
+        "31.1328272",
+        "121.3928068",
+        "121.3929068"
+      ]
+    }
+  ],
+  "上海南翔印象城": [
+    {
+      "place_id": 224956489,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13454934397,
+      "lat": "31.7829820",
+      "lon": "117.3062677",
+      "category": "leisure",
+      "type": "park",
+      "place_rank": 24,
+      "importance": 0.08006629205767907,
+      "addresstype": "park",
+      "name": "上海园",
+      "display_name": "上海园, 骆岗街道, 包河区, 合肥市, 安徽省, 230051, 中国",
+      "boundingbox": [
+        "31.7829320",
+        "31.7830320",
+        "117.3062177",
+        "117.3063177"
+      ]
+    },
+    {
+      "place_id": 225269486,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1230490580,
+      "lat": "31.7740168",
+      "lon": "117.3325428",
+      "category": "highway",
+      "type": "trunk",
+      "place_rank": 26,
+      "importance": 0.0533996253910124,
+      "addresstype": "trunk",
+      "name": "上海路",
+      "display_name": "上海路, 骆岗街道, 包河区, 合肥市, 安徽省, 230051, 中国",
+      "boundingbox": [
+        "31.7703761",
+        "31.7776575",
+        "117.3324968",
+        "117.3325887"
+      ]
+    },
+    {
+      "place_id": 225591462,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 835043084,
+      "lat": "31.9384461",
+      "lon": "117.2883697",
+      "category": "landuse",
+      "type": "industrial",
+      "place_rank": 24,
+      "importance": 0.08006629205767907,
+      "addresstype": "industrial",
+      "name": "上海铁路物资有限公司合肥分公司",
+      "display_name": "上海铁路物资有限公司合肥分公司, 连水社区, 林店街道, 庐阳区, 合肥市, 安徽省, 中国",
+      "boundingbox": [
+        "31.9372555",
+        "31.9396786",
+        "117.2864701",
+        "117.2902590"
+      ]
+    }
+  ],
+  "上海世纪汇广场": [
+    {
+      "place_id": 224508867,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 958350755,
+      "lat": "31.2297974",
+      "lon": "121.5224929",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "shop",
+      "name": "世纪汇广场",
+      "display_name": "世纪汇广场, 1192号, 世纪大道, 张家楼, 潍坊新村街道, 浦东新区, 上海市, 200120, 中国",
+      "boundingbox": [
+        "31.2286397",
+        "31.2309533",
+        "121.5215988",
+        "121.5238568"
+      ]
+    }
+  ],
+  "上海七宝领展广场": [],
+  "上海维璟印象城": [
+    {
+      "place_id": 224210502,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 452013448,
+      "lat": "31.1326924",
+      "lon": "121.3591695",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08007911268787668,
+      "addresstype": "commercial",
+      "name": "维璟印象城",
+      "display_name": "维璟印象城, 1507号, 莘庄镇, 闵行区, 上海市, 中国",
+      "boundingbox": [
+        "31.1314082",
+        "31.1342837",
+        "121.3577283",
+        "121.3605980"
+      ]
+    }
+  ],
+  "上海长宁来福士": [
+    {
+      "place_id": 225171597,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 765274908,
+      "lat": "31.2184665",
+      "lon": "121.4104486",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "shop",
+      "name": "来福士广场",
+      "display_name": "来福士广场, 凯旋路, 陶家宅, 周家桥街道, 法华, 长宁区, 上海市, 200050, 中国",
+      "boundingbox": [
+        "31.2180096",
+        "31.2190447",
+        "121.4100816",
+        "121.4109713"
+      ]
+    },
+    {
+      "place_id": 224470288,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 11306102763,
+      "lat": "31.2172424",
+      "lon": "121.4139877",
+      "category": "shop",
+      "type": "car",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "shop",
+      "name": "上海长宁来福士体验店",
+      "display_name": "上海长宁来福士体验店, 安化路, 陶家宅, 华阳路街道, 法华, 长宁区, 上海市, 200050, 中国",
+      "boundingbox": [
+        "31.2171924",
+        "31.2172924",
+        "121.4139377",
+        "121.4140377"
+      ]
+    },
+    {
+      "place_id": 225050183,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6541963167,
+      "lat": "31.2066916",
+      "lon": "121.4008072",
+      "category": "office",
+      "type": "educational_institution",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "office",
+      "name": "莱佛士教育",
+      "display_name": "莱佛士教育, 317, 仙霞路, 绿庭, 天山路街道, 法华, 长宁区, 上海市, 200051, 中国",
+      "boundingbox": [
+        "31.2066416",
+        "31.2067416",
+        "121.4007572",
+        "121.4008572"
+      ]
+    }
+  ],
+  "上海迪士尼小镇": [
+    {
+      "place_id": 222880733,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 495825377,
+      "lat": "31.1423269",
+      "lon": "121.6571096",
+      "category": "landuse",
+      "type": "retail",
+      "place_rank": 24,
+      "importance": 0.3834517876427295,
+      "addresstype": "retail",
+      "name": "迪士尼小镇",
+      "display_name": "迪士尼小镇, 川沙新镇, 浦东新区, 上海市, 中国",
+      "boundingbox": [
+        "31.1410542",
+        "31.1435841",
+        "121.6554268",
+        "121.6584254"
+      ]
+    }
+  ],
+  "上海松江万达广场": [
+    {
+      "place_id": 224973713,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1375026376,
+      "lat": "31.0599554",
+      "lon": "121.2388495",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 5.736705577167952e-05,
+      "addresstype": "shop",
+      "name": "万达广场",
+      "display_name": "万达广场, 广富林路, 松江新城国际生态商务区, 中山街道, 松江区, 上海市, 201613, 中国",
+      "boundingbox": [
+        "31.0586840",
+        "31.0614906",
+        "121.2368806",
+        "121.2408682"
+      ]
+    }
+  ],
+  "杭州龙湖滨江天街": [],
+  "杭州滨江宝龙城": [
+    {
+      "place_id": 223925948,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 171897005,
+      "lat": "30.1902866",
+      "lon": "120.1627563",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08006254596780343,
+      "addresstype": "commercial",
+      "name": "宝龙城市广场",
+      "display_name": "宝龙城市广场, 浦沿街道, 滨江区, 杭州市, 浙江省, 中国",
+      "boundingbox": [
+        "30.1883018",
+        "30.1922199",
+        "120.1612493",
+        "120.1647060"
+      ]
+    },
+    {
+      "place_id": 224525945,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 546295255,
+      "lat": "30.3146843",
+      "lon": "120.3799479",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08006254596780343,
+      "addresstype": "commercial",
+      "name": "宝龙城市广场",
+      "display_name": "宝龙城市广场, 白杨街道, 钱塘区, 杭州市, 浙江省, 中国",
+      "boundingbox": [
+        "30.3135592",
+        "30.3158781",
+        "120.3772932",
+        "120.3826019"
+      ]
+    },
+    {
+      "place_id": 223775059,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 539975335,
+      "lat": "30.1900017",
+      "lon": "120.1625307",
+      "category": "building",
+      "type": "retail",
+      "place_rank": 30,
+      "importance": 6.254596780341829e-05,
+      "addresstype": "building",
+      "name": "Powerlong滨江宝龙城",
+      "display_name": "Powerlong滨江宝龙城, 火炬大道, 浦沿街道, 滨江区, 杭州市, 浙江省, 310052, 中国",
+      "boundingbox": [
+        "30.1885721",
+        "30.1912466",
+        "120.1616548",
+        "120.1636708"
+      ]
+    }
+  ],
+  "杭州城北万象城": [
+    {
+      "place_id": 221596639,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1164071816,
+      "lat": "30.3542656",
+      "lon": "120.1082465",
+      "category": "landuse",
+      "type": "retail",
+      "place_rank": 24,
+      "importance": 0.2647815871063118,
+      "addresstype": "retail",
+      "name": "城北万象城",
+      "display_name": "城北万象城, 1499, 良渚街道, 余杭区, 杭州市, 浙江省, 中国",
+      "boundingbox": [
+        "30.3530110",
+        "30.3555897",
+        "120.1070637",
+        "120.1093869"
+      ]
+    }
+  ],
+  "杭州龙湖金沙天街": [
+    {
+      "place_id": 224336651,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 513128456,
+      "lat": "30.3125557",
+      "lon": "120.3226077",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08006254596780343,
+      "addresstype": "commercial",
+      "name": "龙湖金沙天街",
+      "display_name": "龙湖金沙天街, 下沙街道, 钱塘区, 杭州市, 浙江省, 中国",
+      "boundingbox": [
+        "30.3120189",
+        "30.3129371",
+        "120.3212197",
+        "120.3240030"
+      ]
+    },
+    {
+      "place_id": 224187436,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1023924496,
+      "lat": "30.3125543",
+      "lon": "120.3227449",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 6.254596780341829e-05,
+      "addresstype": "shop",
+      "name": "龙湖金沙天街",
+      "display_name": "龙湖金沙天街, 龙湖天街步行街, 下沙街道, 钱塘区, 杭州市, 浙江省, 310018, 中国",
+      "boundingbox": [
+        "30.3121803",
+        "30.3128866",
+        "120.3215373",
+        "120.3239553"
+      ]
+    },
+    {
+      "place_id": 224116709,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1023924497,
+      "lat": "30.3123332",
+      "lon": "120.3231236",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 6.254596780341829e-05,
+      "addresstype": "shop",
+      "name": "龙湖金沙天街",
+      "display_name": "龙湖金沙天街, 560, 金沙大道, 下沙街道, 钱塘区, 杭州市, 浙江省, 310018, 中国",
+      "boundingbox": [
+        "30.3121017",
+        "30.3124479",
+        "120.3224506",
+        "120.3237125"
+      ]
+    }
+  ],
+  "杭州临平银泰城": [
+    {
+      "place_id": 224651518,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1180989683,
+      "lat": "30.4078522",
+      "lon": "120.2982645",
+      "category": "landuse",
+      "type": "residential",
+      "place_rank": 24,
+      "importance": 0.08006254596780343,
+      "addresstype": "residential",
+      "name": "理想·银泰城",
+      "display_name": "理想·银泰城, 南苑街道, 临平区, 杭州市, 浙江省, 中国",
+      "boundingbox": [
+        "30.4053005",
+        "30.4087446",
+        "120.2954410",
+        "120.2992222"
+      ]
+    },
+    {
+      "place_id": 224208541,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1182742295,
+      "lat": "30.4120870",
+      "lon": "120.2943541",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08006254596780343,
+      "addresstype": "commercial",
+      "name": "杭州临平银泰城亚朵酒店",
+      "display_name": "杭州临平银泰城亚朵酒店, 南苑街道, 临平区, 杭州市, 浙江省, 中国",
+      "boundingbox": [
+        "30.4118096",
+        "30.4123296",
+        "120.2940974",
+        "120.2946057"
+      ]
+    },
+    {
+      "place_id": 224323289,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1185102068,
+      "lat": "30.4284754",
+      "lon": "120.3014745",
+      "category": "building",
+      "type": "hotel",
+      "place_rank": 30,
+      "importance": 6.254596780341829e-05,
+      "addresstype": "building",
+      "name": "忆泊城市酒店(临平银泰百货邱山大街店)",
+      "display_name": "忆泊城市酒店(临平银泰百货邱山大街店), 复兴弄, 东湖街道, 临平区, 杭州市, 浙江省, 中国",
+      "boundingbox": [
+        "30.4281543",
+        "30.4289902",
+        "120.3009977",
+        "120.3019384"
+      ]
+    }
+  ],
+  "苏州中心": [
+    {
+      "place_id": 225303769,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 473795346,
+      "lat": "31.3187066",
+      "lon": "120.6727602",
+      "category": "landuse",
+      "type": "retail",
+      "place_rank": 24,
+      "importance": 0.08006827573052565,
+      "addresstype": "retail",
+      "name": "苏州中心",
+      "display_name": "苏州中心, 湖西社工委, 金鸡湖街道, 苏州工业园区, 苏州市, 江苏省, 中国",
+      "boundingbox": [
+        "31.3153773",
+        "31.3224130",
+        "120.6711097",
+        "120.6758156"
+      ]
+    },
+    {
+      "place_id": 225041664,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 7418477815,
+      "lat": "31.3181873",
+      "lon": "120.6740321",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 6.82757305256278e-05,
+      "addresstype": "highway",
+      "name": "苏州中心",
+      "display_name": "苏州中心, 星光街, 湖左岸社区, 湖西社工委, 金鸡湖街道, 苏州工业园区, 苏州市, 江苏省, 215021, 中国",
+      "boundingbox": [
+        "31.3181373",
+        "31.3182373",
+        "120.6739821",
+        "120.6740821"
+      ]
+    }
+  ],
+  "苏州东吴龙湖天街": [],
+  "嘉兴八佰伴": [
+    {
+      "place_id": 223815849,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1126494354,
+      "lat": "30.7333471",
+      "lon": "120.7314273",
+      "category": "landuse",
+      "type": "retail",
+      "place_rank": 24,
+      "importance": 0.08005225223163193,
+      "addresstype": "retail",
+      "name": "嘉兴八佰伴(华府店)",
+      "display_name": "嘉兴八佰伴(华府店), 城南街道, 南湖区, 嘉兴市, 浙江省, 中国",
+      "boundingbox": [
+        "30.7319737",
+        "30.7343455",
+        "120.7305247",
+        "120.7323445"
+      ]
+    }
+  ],
+  "嘉兴南湖万达广场": [
+    {
+      "place_id": 224993020,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1276454322,
+      "lat": "30.7381932",
+      "lon": "120.7983732",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 5.225223163190688e-05,
+      "addresstype": "shop",
+      "name": "南湖万达广场",
+      "display_name": "南湖万达广场, 广益路, 长水街道, 南湖区, 嘉兴市, 浙江省, 314000, 中国",
+      "boundingbox": [
+        "30.7378197",
+        "30.7385390",
+        "120.7962295",
+        "120.8005371"
+      ]
+    }
+  ],
+  "桐乡新城吾悦广场": {
+    "error": "ReadTimeout"
+  },
+  "桐乡万象汇": [
+    {
+      "place_id": 222792541,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 11178381826,
+      "lat": "30.9626419",
+      "lon": "121.8031427",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 6.247730220488315e-05,
+      "addresstype": "highway",
+      "name": "祥凯路万隆村委会",
+      "display_name": "祥凯路万隆村委会, 万三四路, 万祥镇, 浦东新区, 上海市, 201306, 中国",
+      "boundingbox": [
+        "30.9625919",
+        "30.9626919",
+        "121.8030927",
+        "121.8031927"
+      ]
+    }
+  ],
+  "海宁银泰城": [
+    {
+      "place_id": 224538730,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 778727385,
+      "lat": "30.5033354",
+      "lon": "120.6896474",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08005531166552221,
+      "addresstype": "commercial",
+      "name": "海宁银泰城",
+      "display_name": "海宁银泰城, 海洲街道, 海宁市, 嘉兴市, 浙江省, 中国",
+      "boundingbox": [
+        "30.5012508",
+        "30.5047167",
+        "120.6883389",
+        "120.6911015"
+      ]
+    }
+  ],
+  "蚌埠万达广场": {
+    "error": "ReadTimeout"
+  },
+  "宣城万达广场": [
+    {
+      "place_id": 223829893,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 768465579,
+      "lat": "30.9375008",
+      "lon": "118.7354156",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08006104905775537,
+      "addresstype": "commercial",
+      "name": "万达广场",
+      "display_name": "万达广场, 飞彩街道, 宣城市经济开发区, 宣州区, 宣城市, 安徽省, 中国",
+      "boundingbox": [
+        "30.9365838",
+        "30.9397797",
+        "118.7317521",
+        "118.7368765"
+      ]
+    }
+  ],
+  "瑞安吾悦广场": [
+    {
+      "place_id": 230081719,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1241982950,
+      "lat": "27.7853848",
+      "lon": "120.6592474",
+      "category": "landuse",
+      "type": "retail",
+      "place_rank": 24,
+      "importance": 0.08005751201647972,
+      "addresstype": "retail",
+      "name": "吾悦广场",
+      "display_name": "吾悦广场, 莘塍街道, 瑞安市, 温州市, 浙江省, 中国",
+      "boundingbox": [
+        "27.7847678",
+        "27.7863814",
+        "120.6576812",
+        "120.6607872"
+      ]
+    }
+  ],
+  "上海1862时尚艺术中心": [],
+  "上海MAO Livehouse": [],
+  "上海浅水湾文化艺术中心": [
+    {
+      "place_id": 227130973,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 257856048,
+      "lat": "31.2461748",
+      "lon": "121.4296816",
+      "category": "amenity",
+      "type": "arts_centre",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "amenity",
+      "name": "Qian Shui Wan Creative Art Center",
+      "display_name": "Qian Shui Wan Creative Art Center, 179, 宜昌路, 药水弄, 长寿路街道, 普陀区, 上海市, 200060, 中国",
+      "boundingbox": [
+        "31.2459662",
+        "31.2463801",
+        "121.4294195",
+        "121.4299438"
+      ]
+    }
+  ],
+  "上海育音堂音乐公园": [
+    {
+      "place_id": 225005024,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 11245410915,
+      "lat": "31.2210974",
+      "lon": "121.4175216",
+      "category": "amenity",
+      "type": "bar",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "amenity",
+      "name": "YuYinTang Park",
+      "display_name": "YuYinTang Park, 长宁路, 江苏路街道, 法华, 长宁区, 上海市, 200042, 中国",
+      "boundingbox": [
+        "31.2210474",
+        "31.2211474",
+        "121.4174716",
+        "121.4175716"
+      ]
+    }
+  ],
+  "上海育音堂": [
+    {
+      "place_id": 224124603,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4476495995,
+      "lat": "31.2109995",
+      "lon": "121.4121438",
+      "category": "amenity",
+      "type": "bar",
+      "place_rank": 30,
+      "importance": 7.91126878766616e-05,
+      "addresstype": "amenity",
+      "name": "YuYinTang Livehouse",
+      "display_name": "YuYinTang Livehouse, 851, 凯旋路, 天山路街道, 法华, 长宁区, 上海市, 200050, 中国",
+      "boundingbox": [
+        "31.2109495",
+        "31.2110495",
+        "121.4120938",
+        "121.4121938"
+      ]
+    }
+  ],
+  "上海北外滩友邦大剧院": [],
+  "杭州酒球会": [],
+  "杭州MAO Livehouse尚城1157": []
+}

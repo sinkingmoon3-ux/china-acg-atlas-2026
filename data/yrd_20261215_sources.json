@@ -1,0 +1,302 @@
+{
+  "events": [
+    {
+      "event_id": "yrd-zhoushan-baolong-20240712",
+      "name": "舟山·宝龙广场动漫次元嘉年华",
+      "city": "舟山市",
+      "start_date": "2024-07-12",
+      "end_date": "2024-07-14",
+      "activity_days": 3,
+      "address": "舟山宝龙广场 定海区定沈路699号",
+      "source_url": "https://www.nyato.com/manzhan/38167/",
+      "status": "archived_schedule",
+      "source_kind": "ticket_schedule",
+      "evidence_note": "喵特公开活动档期列出7月12—14日和场馆地址。尚无独立举办实况证据，三天仅作计划展期。",
+      "kind": "expo",
+      "sources": [
+        "https://www.nyato.com/manzhan/38167/"
+      ]
+    },
+    {
+      "event_id": "yrd-bozhou-panda03-20250802",
+      "name": "亳州熊猫漫展第三届",
+      "city": "亳州市",
+      "start_date": "2025-08-02",
+      "end_date": "2025-08-02",
+      "activity_days": 1,
+      "address": "亳芜铁山宾馆 合欢路86号",
+      "source_url": "https://www.bilibili.com/video/BV1ok8szREbU/",
+      "status": "archived_schedule",
+      "source_kind": "secondary_schedule",
+      "evidence_note": "零距离会展公开排期。携程酒店地址核对一致。未取得事后报道，不作为已举办证据。",
+      "kind": "expo",
+      "sources": [
+        "https://www.bilibili.com/video/BV1ok8szREbU/"
+      ]
+    },
+    {
+      "event_id": "yrd-bozhou-acg06-20250803",
+      "name": "亳州ACG06届动漫展",
+      "city": "亳州市",
+      "start_date": "2025-08-03",
+      "end_date": "2025-08-03",
+      "activity_days": 1,
+      "address": "亳州桐禧东方酒店 翡翠庄园南门对面",
+      "source_url": "https://www.bilibili.com/video/BV1ok8szREbU/",
+      "status": "archived_schedule",
+      "source_kind": "secondary_schedule",
+      "evidence_note": "零距离会展公开排期明确日期及酒店。未取得事后报道。",
+      "kind": "expo",
+      "sources": [
+        "https://www.bilibili.com/video/BV1ok8szREbU/"
+      ]
+    },
+    {
+      "event_id": "yrd-bozhou-mengcheng-baiyu03-20250803",
+      "name": "蒙城第三届百屿动漫嘉年华",
+      "city": "亳州市",
+      "start_date": "2025-08-03",
+      "end_date": "2025-08-03",
+      "activity_days": 1,
+      "address": "蒙城县 鲲鹏大酒店 齐山路与鲲鹏路交叉口西南约60米",
+      "source_url": "https://www.bilibili.com/video/BV1ok8szREbU/",
+      "status": "archived_schedule",
+      "source_kind": "secondary_schedule",
+      "evidence_note": "零距离会展公开排期。蒙城县归亳州市。未取得事后报道。",
+      "kind": "expo",
+      "sources": [
+        "https://www.bilibili.com/video/BV1ok8szREbU/"
+      ]
+    },
+    {
+      "event_id": "yrd-zhoushan-mengjing-20250719",
+      "name": "舟山·梦境动漫游戏嘉年华",
+      "city": "舟山市",
+      "start_date": "2025-07-19",
+      "end_date": "2025-07-19",
+      "activity_days": 1,
+      "address": "舟山新金海饭店 定海区环城南路321号",
+      "source_url": "https://www.bilibili.com/opus/1083176436968194072",
+      "status": "archived_schedule",
+      "source_kind": "secondary_schedule",
+      "evidence_note": "零距离会展公开月度排期记录日期与地址。未取得事后报道。",
+      "kind": "expo",
+      "sources": [
+        "https://www.bilibili.com/opus/1083176436968194072"
+      ]
+    },
+    {
+      "event_id": "yrd-zhoushan-mengjing-20251001",
+      "name": "舟山·梦境动漫游戏嘉年华",
+      "city": "舟山市",
+      "start_date": "2025-10-01",
+      "end_date": "2025-10-01",
+      "activity_days": 1,
+      "address": "舟山新金海饭店 定海区环城南路321号",
+      "source_url": "https://www.douyin.com/video/7554357909392510244",
+      "status": "archived_schedule",
+      "source_kind": "secondary_schedule",
+      "evidence_note": "活动宣传视频发布于2025年9月，写明10月1日同一饭店的售票档期。与7月19日为不同日期，未取得事后报道。",
+      "kind": "expo",
+      "sources": [
+        "https://www.douyin.com/video/7554357909392510244"
+      ]
+    },
+    {
+      "event_id": "yrd-taizhou-tct-ccs-20250719",
+      "name": "台州首届TCT动漫嘉年华暨第十五届CCS动漫展",
+      "city": "台州市",
+      "start_date": "2025-07-19",
+      "end_date": "2025-07-20",
+      "activity_days": 2,
+      "address": "台州国际博览中心4号馆 心海路588号",
+      "source_url": "https://tidenews.com.cn/video_detail.html?id=3186627",
+      "status": "held",
+      "source_kind": "news_report",
+      "evidence_note": "潮新闻7月22日事后现场报道确认两个展会联动及4号馆。浙江省国际会议展览业协会的7月展会计划补充7月19—20日。联动按一条事件计算。",
+      "kind": "expo",
+      "sources": [
+        "https://tidenews.com.cn/video_detail.html?id=3186627",
+        "https://www.zjceia.com/index/zhxxjn/5850.html"
+      ]
+    },
+    {
+      "event_id": "yrd-nanjing-fanren-music-20251231",
+      "name": "凡人动画视听音乐会·南京首演",
+      "city": "南京市",
+      "start_date": "2025-12-31",
+      "end_date": "2025-12-31",
+      "activity_days": 1,
+      "address": "南京保利大剧院",
+      "source_url": "https://ent.sina.cn/2026-01-01/detail-inheumpq8522818.d.html",
+      "status": "held",
+      "source_kind": "news_report",
+      "evidence_note": "扬子晚报事后报道，明确2025年12月31日晚在南京保利大剧院演出。仅纳入当晚，不计后续巡演。",
+      "kind": "music",
+      "sources": [
+        "https://ent.sina.cn/2026-01-01/detail-inheumpq8522818.d.html"
+      ]
+    },
+    {
+      "event_id": "yrd-suzhou-sfi-music-20250601",
+      "name": "童年放映机——上海美术电影制片厂动画音乐会",
+      "city": "苏州市",
+      "start_date": "2025-06-01",
+      "end_date": "2025-06-01",
+      "activity_days": 1,
+      "address": "苏州文化艺术中心·大道喜剧院",
+      "source_url": "https://www.sipac.gov.cn/szgyyq/dthg202505/202505/03a5beaf66604dc9839f657552f2b15b.shtml",
+      "status": "archived_schedule",
+      "source_kind": "organizer_schedule",
+      "evidence_note": "苏州工业园区和上影元公布两场同日演出，按一个档期日计。来源均为事前。",
+      "kind": "music",
+      "sources": [
+        "https://www.sipac.gov.cn/szgyyq/dthg202505/202505/03a5beaf66604dc9839f657552f2b15b.shtml",
+        "https://www.sfi-sh.com/News/169"
+      ]
+    },
+    {
+      "event_id": "yrd-shanghai-sfi-music-20250602",
+      "name": "上美影国潮动画音乐会",
+      "city": "上海市",
+      "start_date": "2025-06-02",
+      "end_date": "2025-06-02",
+      "activity_days": 1,
+      "address": "上海西岸大剧院·大剧场",
+      "source_url": "https://www.sfi-sh.com/News/169",
+      "status": "archived_schedule",
+      "source_kind": "organizer_schedule",
+      "evidence_note": "上影元公布的两场同日档期，按一个日历日计算。未独立核验举办。",
+      "kind": "music",
+      "sources": [
+        "https://www.sfi-sh.com/News/169"
+      ]
+    },
+    {
+      "event_id": "yrd-shanghai-arknights-music-20250501",
+      "name": "2025明日方舟音律联觉·熠曲丰碑",
+      "city": "上海市",
+      "start_date": "2025-05-01",
+      "end_date": "2025-05-04",
+      "activity_days": 4,
+      "address": "上海梅赛德斯-奔驰文化中心 浦东新区世博大道1200号",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_31252308",
+      "status": "held",
+      "source_kind": "news_report",
+      "evidence_note": "活动事后报道核对5月1—4日8场演出，按4个日历日计。官方排期与报道一致。",
+      "kind": "music",
+      "sources": [
+        "https://www.thepaper.cn/newsDetail_forward_31252308",
+        "https://www.bilibili.com/video/BV1A4oQYiEwj/"
+      ]
+    },
+    {
+      "event_id": "yrd-shanghai-genshin-music-20230929",
+      "name": "原神交响音乐会2023·上海站",
+      "city": "上海市",
+      "start_date": "2023-09-29",
+      "end_date": "2023-09-30",
+      "activity_days": 2,
+      "address": "上海梅赛德斯-奔驰文化中心 浦东新区世博大道1200号",
+      "source_url": "https://fun.youth.cn/yl24xs/202310/t20231002_14826289.htm",
+      "status": "held",
+      "source_kind": "news_report",
+      "evidence_note": "中国青年网事后报道证实9月29—30日均举办，日期和场馆与米哈游官方活动页一致。",
+      "kind": "music",
+      "sources": [
+        "https://fun.youth.cn/yl24xs/202310/t20231002_14826289.htm",
+        "https://act.mihoyo.com/ys/event/e20230801music/index.html"
+      ]
+    }
+  ],
+  "shops": [
+    {
+      "space_id": "yrd-heyzakka-kunshan-mixc",
+      "name": "HEYZAKKA黑扎咔潮玩谷社（昆山万象汇店）",
+      "city": "苏州市",
+      "address": "昆山市前进西路1266号昆山万象汇",
+      "retail_type": "acg_store",
+      "source_url": "https://finance.sina.com.cn/tech/roll/2025-03-25/doc-ineqvkva0144229.shtml",
+      "evidence_note": "商业媒体的2025年3月门店报道。记录当时可查的门店，不推断其他年份或当前营业。坐标为商场代表点。",
+      "observed_at": "2025-03-25",
+      "raw_lat": null,
+      "raw_lon": null
+    },
+    {
+      "space_id": "yrd-heyzakka-hangzhou-joycity",
+      "name": "HEYZAKKA黑扎咔潮玩谷社（杭州大悦城店）",
+      "city": "杭州市",
+      "address": "拱墅区隐秀路1号杭州大悦城",
+      "retail_type": "acg_store",
+      "source_url": "https://finance.sina.com.cn/tech/roll/2025-03-25/doc-ineqvkva0144229.shtml",
+      "evidence_note": "商业媒体的2025年3月门店报道。记录当时可查的门店，不推断其他年份或当前营业。坐标为商场代表点。",
+      "observed_at": "2025-03-25",
+      "raw_lat": null,
+      "raw_lon": null
+    },
+    {
+      "space_id": "yrd-heyzakka-shanghai-jingan-joycity",
+      "name": "HEYZAKKA黑扎咔潮玩谷社（上海静安大悦城店）",
+      "city": "上海市",
+      "address": "静安区西藏北路166号静安大悦城",
+      "retail_type": "acg_store",
+      "source_url": "https://finance.sina.com.cn/tech/roll/2025-03-25/doc-ineqvkva0144229.shtml",
+      "evidence_note": "商业媒体的2025年3月门店报道。记录当时可查的门店，不推断其他年份或当前营业。坐标为商场代表点。",
+      "observed_at": "2025-03-25",
+      "raw_lat": null,
+      "raw_lon": null
+    }
+  ],
+  "venues": [
+    {
+      "name": "昆山万象汇",
+      "city": "苏州市",
+      "pattern": "昆山万象汇|前进西路1266",
+      "lat": 31.3836058,
+      "lon": 120.9231302,
+      "coordinate_source": "https://www.openstreetmap.org/way/1089576223"
+    },
+    {
+      "name": "杭州大悦城",
+      "city": "杭州市",
+      "pattern": "杭州大悦城|隐秀路1号",
+      "lat": 30.3036102,
+      "lon": 120.1253132,
+      "coordinate_source": "https://www.openstreetmap.org/way/624160537"
+    },
+    {
+      "name": "苏州文化艺术中心",
+      "city": "苏州市",
+      "pattern": "苏州文化艺术中心|大道喜剧院|观枫街1号",
+      "lat": 31.3231893,
+      "lon": 120.6987101,
+      "coordinate_source": "https://www.openstreetmap.org/way/462720282",
+      "coordinate_note": "苏州文化艺术中心建筑代表点，大道喜剧院属于该中心，不指向剧院内部。"
+    },
+    {
+      "name": "上海西岸大剧院",
+      "city": "上海市",
+      "pattern": "西岸大剧院",
+      "lat": 31.1652795,
+      "lon": 121.4612253,
+      "coordinate_source": "https://www.openstreetmap.org/way/863990759"
+    },
+    {
+      "name": "台州国际博览中心",
+      "city": "台州市",
+      "pattern": "台州国际博览中心|心海路588号",
+      "lat": 28.6238192,
+      "lon": 121.3848982,
+      "coordinate_source": "https://www.openstreetmap.org/way/1155698045"
+    },
+    {
+      "name": "南京国际青年文化中心",
+      "city": "南京市",
+      "pattern": "南京保利大剧院|南京国际青年文化中心|邺城路6号",
+      "lat": 31.9937305,
+      "lon": 118.7026288,
+      "coordinate_source": "https://www.openstreetmap.org/relation/21635287",
+      "coordinate_note": "保利大剧院位于南京国际青年文化中心内。坐标是该建筑综合体代表点。"
+    }
+  ]
+}
